@@ -383,6 +383,28 @@ h2{letter-spacing:-.01em}
 }
 .piercer .pic{aspect-ratio:5/6;border-radius:0;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 140' preserveAspectRatio='none'%3E%3Cpath d='M0 140V58C0 28 22 9 50 0c28 9 50 28 50 58v82z'/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 140' preserveAspectRatio='none'%3E%3Cpath d='M0 140V58C0 28 22 9 50 0c28 9 50 28 50 58v82z'/%3E%3C/svg%3E") center/100% 100% no-repeat}
 .gh-art{width:min(100%,500px)}
+
+/* --- правки: пирсинг бордовый, фото мастеров прямоугольные, кнопки-«щиты» --- */
+#piercing{background:radial-gradient(70% 60% at 90% 0%,rgba(160,40,56,.4),transparent 70%),#3d0f17;color:var(--soft)}
+#piercing h2,#piercing h3{color:var(--text)}
+#piercing .sec-head>p,#piercing p,#piercing .note{color:var(--soft)}
+#piercing .kicker{color:var(--rose)}#piercing .kicker::before{color:var(--bord-2)}
+#piercing .link{color:var(--text)}
+#piercing .pic{background:var(--ph)}
+#piercing [class*="line"],#piercing dl div,#piercing .piercers,#piercing .flt,#piercing .filters,#piercing hr{border-color:rgba(241,236,232,.22)!important}
+#piercing *{--ink:var(--text);--ink-mute:var(--soft)}
+.master .pic,.piercer .pic{-webkit-mask:none!important;mask:none!important;border-radius:0}
+.master .pic{aspect-ratio:4/5}.piercer .pic{aspect-ratio:4/5}
+.btn{position:relative;clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,14px 100%,0 50%);padding:16px 34px;letter-spacing:.04em;background:linear-gradient(180deg,#9a2a39,#6e1a26);box-shadow:none}
+.btn::before{content:"";position:absolute;inset:4px;clip-path:inherit;border:0;background:none;
+  outline:1px solid rgba(241,236,232,.35);outline-offset:-1px;pointer-events:none;
+  clip-path:polygon(12px 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,12px 100%,0 50%)}
+.btn:hover{background:linear-gradient(180deg,#b0334400,#b03344),#8e2633}
+#prices .btn,#book .btn{background:linear-gradient(180deg,#f6f0ec,#e2d6d0);color:#5a1620}
+#prices .btn::before,#book .btn::before{outline-color:rgba(90,22,32,.35)}
+.nav .btn{padding:11px 26px}
+#piercing .facts b,#piercing .type .price{color:var(--rose)}
+#piercing .flt{color:var(--soft)}#piercing .flt[aria-pressed="true"]{color:var(--text);border-bottom-color:var(--rose)}
 </style>
 </head>
 <body>
@@ -502,41 +524,41 @@ h2{letter-spacing:-.01em}
         <figcaption><span class="wt">Роза с кинжалом</span><span class="wm">Вера · неотрадишнл · предплечье</span></figcaption>
       </figure>
       <figure class="work rv" style="--c:8/13;--mt:120px;--ar:3/4">
-        <button class="work-btn" type="button" aria-label="Открыть крупно: орнаментальный рукав">
-          <div class="pic"><div class="ph" aria-hidden="true">фото работы</div><img src="img/work-2.jpg" alt="Блэкворк: орнаментальный рукав на предплечье" loading="lazy" onerror="this.remove()"></div>
+        <button class="work-btn" type="button" aria-label="Открыть крупно: жидкий блэкворк">
+          <div class="pic"><div class="ph" aria-hidden="true">фото работы</div><img src="img/work-2.jpg" alt="Абстрактный жидкий блэкворк на шее, плече и руке" loading="lazy" onerror="this.remove()"></div>
         </button>
-        <figcaption><span class="wt">Орнаментальный рукав</span><span class="wm">Тимур · блэкворк · предплечье</span></figcaption>
+        <figcaption><span class="wt">Жидкий блэкворк</span><span class="wm">Тимур · дарк-арт · шея и рука</span></figcaption>
       </figure>
-      <figure class="work rv" style="--c:2/6;--ar:1/1">
-        <button class="work-btn" type="button" aria-label="Открыть крупно: веточка с ягодами">
-          <div class="pic"><div class="ph" aria-hidden="true">фото работы</div><img src="img/work-3.jpg" alt="Файнлайн: тонкая веточка с ягодами на ключице" loading="lazy" onerror="this.remove()"></div>
+      <figure class="work rv" style="--c:2/6;--ar:4/5">
+        <button class="work-btn" type="button" aria-label="Открыть крупно: лилии с солнцем и луной">
+          <div class="pic"><div class="ph" aria-hidden="true">фото работы</div><img src="img/work-3.jpg" alt="Файнлайн: лилии с лавандовой растушёвкой, солнце и луна на плече" loading="lazy" onerror="this.remove()"></div>
         </button>
-        <figcaption><span class="wt">Веточка с ягодами</span><span class="wm">Лиля · файнлайн · ключица</span></figcaption>
+        <figcaption><span class="wt">Лилии, солнце и луна</span><span class="wm">Лиля · файнлайн с цветом · плечо</span></figcaption>
       </figure>
-      <figure class="work rv" style="--c:7/13;--mt:40px;--ar:4/3">
-        <button class="work-btn" type="button" aria-label="Открыть крупно: череп ворона гравюрой">
-          <div class="pic"><div class="ph" aria-hidden="true">фото работы</div><img src="img/work-4.jpg" alt="Графика: череп ворона в технике гравюры на плече" loading="lazy" onerror="this.remove()"></div>
+      <figure class="work rv" style="--c:7/13;--mt:40px;--ar:4/5">
+        <button class="work-btn" type="button" aria-label="Открыть крупно: рукав с котами">
+          <div class="pic"><div class="ph" aria-hidden="true">фото работы</div><img src="img/work-4.jpg" alt="Графика: рукав с мистическими котами, облаками и звёздами" loading="lazy" onerror="this.remove()"></div>
         </button>
-        <figcaption><span class="wt">Череп ворона гравюрой</span><span class="wm">Артём · графика · плечо</span></figcaption>
+        <figcaption><span class="wt">Рукав с котами</span><span class="wm">Артём · графика · рука целиком</span></figcaption>
       </figure>
       <figure class="work rv" style="--c:1/6;--ar:4/5">
-        <button class="work-btn" type="button" aria-label="Открыть крупно: сердце в шипах">
-          <div class="pic"><div class="ph" aria-hidden="true">фото работы</div><img src="img/work-5.jpg" alt="Неотрадишнл: сердце в шипах на кисти" loading="lazy" onerror="this.remove()"></div>
+        <button class="work-btn" type="button" aria-label="Открыть крупно: подтёки туши">
+          <div class="pic"><div class="ph" aria-hidden="true">фото работы</div><img src="img/work-5.jpg" alt="Блэкворк: подтёки туши от спины до плеча" loading="lazy" onerror="this.remove()"></div>
         </button>
-        <figcaption><span class="wt">Сердце в шипах</span><span class="wm">Вера · неотрадишнл · кисть</span></figcaption>
+        <figcaption><span class="wt">Подтёки туши</span><span class="wm">Тимур · блэкворк · спина и плечо</span></figcaption>
       </figure>
       <figure class="work rv" style="--c:7/12;--mt:90px;--ar:4/5">
-        <button class="work-btn" type="button" aria-label="Открыть крупно: витраж собора">
-          <div class="pic"><div class="ph" aria-hidden="true">фото работы</div><img src="img/work-6.jpg" alt="Блэкворк: витраж собора на спине" loading="lazy" onerror="this.remove()"></div>
+        <button class="work-btn" type="button" aria-label="Открыть крупно: ирис и созвездие">
+          <div class="pic"><div class="ph" aria-hidden="true">фото работы</div><img src="img/work-6.jpg" alt="Файнлайн: ирис с луной и созвездием на предплечье" loading="lazy" onerror="this.remove()"></div>
         </button>
-        <figcaption><span class="wt">Витраж собора</span><span class="wm">Тимур · блэкворк · спина</span></figcaption>
+        <figcaption><span class="wt">Ирис и созвездие</span><span class="wm">Лиля · файнлайн · предплечье</span></figcaption>
       </figure>
     </div>
   </div>
 </section>
 
 <!-- ===== PIERCING ===== -->
-<section class="sec light" id="piercing" aria-labelledby="piercing-title">
+<section class="sec s-b" id="piercing" aria-labelledby="piercing-title">
   <div class="wrap">
     <div class="p-intro">
       <div><p class="kicker">Каталог проколов</p><h2 class="rv" id="piercing-title">Пирсинг</h2></div>

@@ -66,3 +66,17 @@ Dramatic low-key editorial photograph: a tattoo artist's hands in black nitrile 
 
 ## hero-arch-b.jpg — 3:4 (vertical)
 Dramatic low-key editorial portrait of a young woman seen from behind over her shoulder, dark hair up, a large fresh fine-line blackwork tattoo of a gothic cathedral rose window and lancet arches covering her upper back, single hard spotlight, deep burgundy wine-red rim light, background pure black, cinematic, modern premium fashion photography, film grain. No text, no skulls, no candles.
+## work-2.jpg — 4:5 (vertical)
+Photograph of a young woman with a short dark bob, face cropped at the lips, showing a large abstract "liquid" blackwork tattoo: solid black ink flowing in organic swirling strokes with negative-space skin drops and streaks, covering her neck, shoulder and whole arm which is folded across her chest, modern dark art blackwork style. Moody low-key studio light, deep burgundy wine-red rim light on the edge of the shoulder, near-black background, black tank top, skin texture, film grain, editorial. No readable text.
+
+## work-3.jpg — 4:5 (vertical)
+Close-up photograph of a woman's upper arm and shoulder from the side with a delicate fineline tattoo: two large lilies with soft lavender, violet and pale blue watercolor shading and thin black outlines, thin leaves, a fineline sun with rays and dotwork above, a small crescent moon with dots and thin dangling lines below. Moody low-key light, soft wine-red rim light, near-black background, black top, skin texture, film grain, editorial. No text.
+
+## work-4.jpg — 4:5 (vertical)
+Photograph of a woman's full arm sleeve tattoo seen from the side: illustrative black and grey blackwork, two fluffy mystical cats with glowing white eyes among swirling clouds, art nouveau waves and four-point sparkling stars, dense black backgrounds with smooth grey shading. Moody low-key studio light with a deep burgundy rim light, near-black background, black crop top, skin texture, film grain, editorial. No text.
+
+## work-5.jpg — 4:5 (vertical)
+Photograph of a man's back and shoulder with a large abstract liquid blackwork tattoo: flowing solid black ink strokes like dripping tar with negative-space skin streaks, wrapping from the spine over the shoulder blade onto the upper arm, modern dark art style. Dramatic top light, deep burgundy rim light, near-black background, skin texture, film grain, editorial. No text.
+
+## work-6.jpg — 4:5 (vertical)
+Close-up photograph of a woman's inner forearm with a delicate fineline tattoo: a single iris flower with soft violet and pale blue shading, thin black linework, a small crescent moon and dotwork constellation, thin vertical lines ending in a tiny diamond. Moody low-key light, soft wine-red rim light, near-black background, skin texture, film grain, editorial. No text.
