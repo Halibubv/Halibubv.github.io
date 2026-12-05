@@ -12,14 +12,14 @@
 <script>document.documentElement.classList.add('js')</script>
 <style>
 :root{
-  --bg:#3a3638;
-  --bg-2:#322f31;
-  --bg-3:#45403f;
-  --line:#57514f;
-  --ph:#4c4745;
+  --bg:#4a141b;
+  --bg-2:#3e1017;
+  --bg-3:#571b23;
+  --line:#7a3a42;
+  --ph:#5e2129;
   --text:#f1ece8;
   --soft:#d9d3cf;
-  --mute:#bdb5b0;
+  --mute:#d3bcbc;
   --rose:#d9a3a9;
   --bord:#7a1f2b;
   --bord-2:#8e2633;
@@ -69,7 +69,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .light .pic .ph{color:#4f4846}
 
 /* ---------- header ---------- */
-.head{position:sticky;top:0;z-index:50;background:rgba(50,47,49,.96);border-bottom:1px solid var(--line)}
+.head{position:sticky;top:0;z-index:50;background:rgba(62,16,23,.96);border-bottom:1px solid var(--line)}
 .head .wrap{display:flex;align-items:center;gap:24px;min-height:72px;max-width:1400px}
 .logo{display:flex;align-items:baseline;gap:10px;text-decoration:none;margin-right:auto;white-space:nowrap}
 .logo b{font:400 28px/1 var(--serif);color:var(--text)}
@@ -97,7 +97,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .hero{position:relative;min-height:90svh;display:flex;align-items:flex-end;background:var(--bg-3)}
 .hero .pic{position:absolute;inset:0;background:var(--bg-3)}
 .hero .pic .ph{align-items:flex-start;justify-content:flex-end;padding:96px var(--pad)}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(50,47,49,.94) 0%,rgba(50,47,49,.82) 34%,rgba(50,47,49,.25) 66%,rgba(50,47,49,0) 100%),linear-gradient(0deg,rgba(50,47,49,.6) 0%,rgba(50,47,49,0) 40%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(62,16,23,.94) 0%,rgba(62,16,23,.82) 34%,rgba(62,16,23,.25) 66%,rgba(62,16,23,0) 100%),linear-gradient(0deg,rgba(62,16,23,.6) 0%,rgba(62,16,23,0) 40%);pointer-events:none}
 .hero-in{position:relative;z-index:2;width:100%;max-width:1400px;margin:0 auto;padding:120px var(--pad) clamp(48px,8vh,96px)}
 .hero-copy{max-width:640px}
 .hero-logo{font:400 22px/1 var(--serif);color:var(--rose);margin-bottom:28px;display:flex;align-items:center;gap:14px}
@@ -304,7 +304,7 @@ h2{font-size:clamp(44px,6.4vw,92px)}
   .masters{grid-template-columns:1fr}
   .master:nth-child(even){margin-top:0}
   .hero{min-height:88svh}
-  .hero::after{background:linear-gradient(0deg,rgba(50,47,49,.97) 0%,rgba(50,47,49,.9) 48%,rgba(50,47,49,.35) 78%,rgba(50,47,49,.15) 100%)}
+  .hero::after{background:linear-gradient(0deg,rgba(62,16,23,.97) 0%,rgba(62,16,23,.9) 48%,rgba(62,16,23,.35) 78%,rgba(62,16,23,.15) 100%)}
   .hero .pic .ph{padding:90px var(--pad)}
   .hero-in{padding-top:180px}
   .facts{grid-template-columns:1fr}
@@ -322,14 +322,14 @@ h2{font-size:clamp(44px,6.4vw,92px)}
 @media (min-width:700px){.nw{white-space:nowrap}}
 /* бордовый заметнее: цены и запись на бордовом, бордовая полоса в шапке и футере */
 .head{border-bottom:2px solid var(--bord)}
-#prices,#book{background:#5a1620}
+#prices,#book{background:#3a3638}
 #prices .btn,#book .btn{background:var(--text);color:var(--bord)}
 #prices .btn:hover,#book .btn:hover{background:#fff}
 #prices [class*="line"],#prices li,#book .f input,#book .f select,#book .f textarea{border-color:rgba(241,236,232,.28)}
-#book .f input,#book .f select,#book .f textarea{background:rgba(30,8,12,.35)}
+#book .f input,#book .f select,#book .f textarea{background:rgba(0,0,0,.18)}
 #prices .kicker,#book .kicker{color:var(--rose)}
 .kicker::before{background:var(--bord-2)}
-.foot{background:var(--wine);border-top:0}
+.foot{background:#2a1013;border-top:0}
 .hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(90,22,32,.35),rgba(90,22,32,0) 60%);pointer-events:none}
 #book .seg span{background:rgba(30,8,12,.35);border-color:rgba(241,236,232,.28)}
 #book .seg input:checked + span{background:var(--text);color:var(--bord);border-color:var(--text);font-weight:500}
