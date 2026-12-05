@@ -61,3 +61,8 @@ Large gothic blackwork tattoo of a cathedral rose window pattern with dotwork sh
 ## interior.jpg — 16:9
 Interior of a dark gothic tattoo studio at night: black walls, burgundy velvet curtain, black leather tattoo bed under a single warm lamp, framed black ink sketches on the wall, candles glow, deep wine-red ambient light, cinematic, film grain. No people, no text, no logos.
 > Интерьер студии: чёрные стены, бордовый бархат, лампа над кушеткой.
+## hero-arch.jpg — 3:4 (vertical)
+Dramatic low-key editorial photograph: a tattoo artist's hands in black nitrile gloves tattooing an intricate fine-line blackwork gothic ornament (lancet arches, rose window lace pattern) on a person's forearm, tattoo pen machine in hand, single hard spotlight from above, deep burgundy wine-red rim light, rest of frame falls to pure black, shallow depth of field, cinematic, modern premium studio, film grain. No text, no skulls, no candles.
+
+## hero-arch-b.jpg — 3:4 (vertical)
+Dramatic low-key editorial portrait of a young woman seen from behind over her shoulder, dark hair up, a large fresh fine-line blackwork tattoo of a gothic cathedral rose window and lancet arches covering her upper back, single hard spotlight, deep burgundy wine-red rim light, background pure black, cinematic, modern premium fashion photography, film grain. No text, no skulls, no candles.
