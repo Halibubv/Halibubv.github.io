@@ -405,6 +405,81 @@ fieldset.f{border:0;padding:0;margin:0}
   [data-par]{translate:none!important}
   .m-card:hover,.m-card:focus-within{transform:none}
 }
+
+/* ===== v4.1: кнопки-ленты и ссылки-кинжалы, флэш-лист, ступени ритуала ===== */
+.btn{min-height:0;padding:6px 0;border:0;background:none;color:var(--bone);font:400 22px/1.1 var(--goth);letter-spacing:0;text-transform:none;gap:14px;box-shadow:none;
+  background-image:linear-gradient(currentColor,currentColor);background-size:0 1px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .35s var(--ease),color .25s}
+.btn::after{content:"";width:40px;height:13px;flex:none;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 14'%3E%3Ccircle cx='2.5' cy='7' r='2.5'/%3E%3Crect x='4' y='6' width='7' height='2'/%3E%3Crect x='11' y='1' width='2.2' height='12'/%3E%3Cpath d='M13.2 4.6L44 7L13.2 9.4Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 14'%3E%3Ccircle cx='2.5' cy='7' r='2.5'/%3E%3Crect x='4' y='6' width='7' height='2'/%3E%3Crect x='11' y='1' width='2.2' height='12'/%3E%3Cpath d='M13.2 4.6L44 7L13.2 9.4Z'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .35s var(--ease)}
+.btn:hover{box-shadow:none;background-size:calc(100% - 54px) 1px;color:#f0aab3}
+.btn:hover::after{transform:translateX(6px)}
+.btn--ghost{border:0}
+.btn--fill{position:relative;min-height:58px;padding:0 46px;background:var(--bord);background-image:none;color:var(--bone);font-size:23px;
+  clip-path:polygon(0 0,100% 0,calc(100% - 18px) 50%,100% 100%,0 100%,18px 50%);transition:background-color .3s,color .3s}
+.btn--fill::after{display:none}
+.btn--fill::before{content:"";position:absolute;inset:6px 24px;border-top:1px solid rgba(239,227,220,.38);border-bottom:1px solid rgba(239,227,220,.38);pointer-events:none;transition:border-color .3s}
+.btn--fill:hover{background:var(--wine);color:var(--bone)}
+.btn--fill:hover::before{border-color:rgba(239,227,220,.8)}
+.btn:focus-visible{outline:2px solid #f0aab3;outline-offset:6px}
+.btn[disabled]{opacity:.5;background-size:0 1px}
+.nav .btn{min-height:44px;padding:0 34px;font-size:19px}
+.light .btn{color:var(--bord)}
+.light .btn--fill{color:var(--bone)}
+.light .btn--ghost{color:var(--bord)}
+.m-body .btn{min-height:0;padding:6px 0;font-size:20px;color:#f0aab3}
+.form-foot .btn{min-height:64px;padding:0 56px;font-size:25px}
+.flash .btn{min-height:0;padding:4px 0;font-size:20px;color:#f0aab3}
+.flash.is-picked .btn{background:none;background-image:linear-gradient(currentColor,currentColor);background-size:calc(100% - 54px) 1px;background-repeat:no-repeat;background-position:0 100%;color:var(--bone)}
+.kicker.cap{font:400 20px/1.2 var(--goth);letter-spacing:0;text-transform:none;color:#e07c89}
+.kicker::before{width:40px;height:13px;background:var(--wine-hi);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 14'%3E%3Ccircle cx='2.5' cy='7' r='2.5'/%3E%3Crect x='4' y='6' width='7' height='2'/%3E%3Crect x='11' y='1' width='2.2' height='12'/%3E%3Cpath d='M13.2 4.6L44 7L13.2 9.4Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 14'%3E%3Ccircle cx='2.5' cy='7' r='2.5'/%3E%3Crect x='4' y='6' width='7' height='2'/%3E%3Crect x='11' y='1' width='2.2' height='12'/%3E%3Cpath d='M13.2 4.6L44 7L13.2 9.4Z'/%3E%3C/svg%3E") center/contain no-repeat;transform:scaleX(-1)}
+
+/* мастера: без карточек, портреты «вразбежку» */
+.masters{gap:clamp(16px,2vw,32px);align-items:start}
+.m-card{background:none;border:0}
+.m-card:nth-child(even){margin-top:clamp(40px,6vw,96px)}
+.m-card:hover,.m-card:focus-within{transform:none;box-shadow:none}
+.m-card .pic{border-bottom:3px solid var(--bord);transition:border-color .3s}
+.m-card .pic img{transition:filter .5s}
+.m-card:hover .pic{border-color:var(--wine-hi)}
+.m-card:hover .pic img{filter:contrast(1.08) saturate(1.15)}
+.m-body{padding:20px 0 0}
+
+/* флэш: один лист на стене вместо сетки карточек */
+.flash-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:0;position:relative;padding:clamp(18px,3vw,48px);border:1px solid rgba(239,227,220,.28);outline:1px solid rgba(239,227,220,.12);outline-offset:9px;
+  background:radial-gradient(60% 50% at 30% 30%,rgba(110,15,28,.28),transparent 70%),radial-gradient(50% 40% at 80% 80%,rgba(110,15,28,.2),transparent 70%),#0d0607}
+.flash-grid::before,.flash-grid::after{content:"";position:absolute;width:34px;height:34px;border:2px solid var(--wine-hi);pointer-events:none}
+.flash-grid::before{top:-14px;left:-14px;border-right:0;border-bottom:0}
+.flash-grid::after{bottom:-14px;right:-14px;border-left:0;border-top:0}
+.flash{grid-column:span 2;background:none;border:0;padding:clamp(14px,1.6vw,24px);gap:10px;border-right:1px dashed rgba(239,227,220,.14);border-bottom:1px dashed rgba(239,227,220,.14)}
+.flash:nth-child(1){grid-column:span 4;grid-row:span 2}
+.flash:nth-child(2),.flash:nth-child(3){border-right:0}
+.flash:nth-child(6){border-right:0}
+.flash:nth-child(n+4){border-bottom:0}
+.flash:hover{border-color:rgba(239,227,220,.14)}
+.flash::before{content:attr(data-id);font:400 22px/1 var(--goth);color:#e07c89}
+.flash-art{background:none;border:0}
+.flash:nth-child(1) .flash-art svg{width:80%;height:80%}
+.flash-art svg{transition:transform .5s var(--ease)}
+.flash:hover .flash-art svg{transform:scale(1.05) rotate(-2deg)}
+.flash-head{align-items:center}
+.flash-name{font-size:28px}
+.flash:nth-child(1) .flash-name{font-size:40px}
+.flash-price{font:400 19px/1 var(--goth);color:var(--bord);background:var(--bone);padding:6px 12px 5px;transform:rotate(-3deg);letter-spacing:0}
+.flash.is-picked{box-shadow:none;border-color:rgba(239,227,220,.14)}
+.flash.is-picked .flash-art{outline:1px solid var(--wine-hi);outline-offset:-1px}
+
+/* как проходит: ступени вниз вместо пяти колонок */
+.steps{display:flex;flex-direction:column;border-top:0}
+.step{display:grid;grid-template-columns:clamp(84px,9vw,140px) minmax(0,1fr);column-gap:clamp(16px,2vw,32px);row-gap:6px;align-items:end;padding:22px 0 26px;border-right:0;border-bottom:1px solid var(--line);width:min(100%,760px)}
+.step+.step{padding-left:0}
+.step:nth-child(2){margin-left:10%}.step:nth-child(3){margin-left:20%}.step:nth-child(4){margin-left:30%}.step:nth-child(5){margin-left:40%}
+.step-n{grid-row:span 2;font-size:clamp(70px,7.5vw,120px);line-height:.85}
+.step h3{font:400 clamp(30px,2.8vw,42px)/1 var(--goth);letter-spacing:0;text-transform:none}
+.step p{max-width:48ch}
+@media (max-width:1024px){.step:nth-child(n){margin-left:calc((var(--k,0)) * 1%)}.step:nth-child(2){--k:6}.step:nth-child(3){--k:12}.step:nth-child(4){--k:18}.step:nth-child(5){--k:24}}
+@media (max-width:820px){.flash-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.flash,.flash:nth-child(n){grid-column:span 1;grid-row:auto;border-right:1px dashed rgba(239,227,220,.14);border-bottom:1px dashed rgba(239,227,220,.14)}.flash:nth-child(1){grid-column:span 2}.flash:nth-child(odd):not(:first-child),.flash:nth-child(1){border-right:0}.flash:nth-child(1) .flash-name{font-size:32px}}
+@media (max-width:640px){.m-card:nth-child(even){margin-top:0}.step:nth-child(n){margin-left:0}.step{grid-template-columns:72px minmax(0,1fr)}.flash-grid{padding:10px}.flash-name{font-size:22px}.flash-price{font-size:16px}.btn--fill{padding:0 36px;font-size:21px}.form-foot .btn{padding:0 40px;font-size:22px}}
+.nav .btn{font-family:var(--goth);text-transform:none;letter-spacing:0}
+@media (max-width:640px){.flash .btn{align-self:flex-start;justify-content:flex-start;white-space:nowrap;min-height:44px;padding:0;font-size:18px;letter-spacing:0;gap:8px}.flash .btn::after{width:26px}.flash-head{align-items:flex-start}.flash-price{font-size:16px;margin-top:4px}.flash{text-align:left}.flash:nth-child(1) .flash-head{align-items:flex-start}}
 </style>
 </head>
 <body>
