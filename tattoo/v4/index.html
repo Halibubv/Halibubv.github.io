@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0b0506">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Monomakh&family=Sofia+Sans:wght@400;500;600&family=Sofia+Sans+Extra+Condensed:wght@700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700&family=Sofia+Sans:wght@400;500;600&family=Sofia+Sans+Extra+Condensed:wght@700;900&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
 <style>
 :root{
@@ -24,7 +24,7 @@
   --err:#ff8f98;
   --grad-title:linear-gradient(180deg,#ec5468 0%,#c22a40 55%,#a81f34 100%);
   --grad-giant:linear-gradient(180deg,#a3192f 0%,#6e0f1c 42%,rgba(60,8,16,.55) 78%,rgba(30,4,8,0) 100%);
-  --goth:"Monomakh","Times New Roman",serif;
+  --goth:"Sofia Sans Condensed","Arial Narrow",sans-serif;
   --sans:"Sofia Sans",system-ui,sans-serif;
   --cond:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;
   --pad:clamp(18px,4vw,64px);
@@ -480,6 +480,25 @@ fieldset.f{border:0;padding:0;margin:0}
 @media (max-width:640px){.m-card:nth-child(even){margin-top:0}.step:nth-child(n){margin-left:0}.step{grid-template-columns:72px minmax(0,1fr)}.flash-grid{padding:10px}.flash-name{font-size:22px}.flash-price{font-size:16px}.btn--fill{padding:0 36px;font-size:21px}.form-foot .btn{padding:0 40px;font-size:22px}}
 .nav .btn{font-family:var(--goth);text-transform:none;letter-spacing:0}
 @media (max-width:640px){.flash .btn{align-self:flex-start;justify-content:flex-start;white-space:nowrap;min-height:44px;padding:0;font-size:18px;letter-spacing:0;gap:8px}.flash .btn::after{width:26px}.flash-head{align-items:flex-start}.flash-price{font-size:16px;margin-top:4px}.flash{text-align:left}.flash:nth-child(1) .flash-head{align-items:flex-start}}
+.proc-head{display:flex;flex-direction:column;gap:18px;margin-bottom:clamp(32px,4vw,56px)}
+.proc-head .lead{max-width:62ch}
+.step:nth-child(n){margin-left:0!important}
+.step{width:100%;max-width:none}
+#prices .price-list li{border-color:var(--line)}
+#prices .pd{color:var(--mute)}
+#prices .pv{color:#f0aab3}
+#prices .price-list{border-top-color:var(--wine)}
+#prices .note{color:#e07c89;border-color:var(--wine)}
+#prices .btn--fill{color:var(--bone)}
+.step-n{line-height:.9}
+.has-gt{background:none!important;line-height:0;padding:0}
+.gt{display:block;height:clamp(58px,7.4vw,124px);width:auto;max-width:100%;object-fit:contain;object-position:left;mix-blend-mode:lighten}
+#process-title .gt{height:clamp(50px,6vw,104px)}
+.care h3 .gt{height:clamp(50px,5.4vw,92px)}
+.logo-img{height:42px;width:auto;display:block;mix-blend-mode:lighten}
+#prices .price-side p{color:var(--mute)}
+#prices .price-side p.note{color:#e07c89}
+.gt,.logo-img{mix-blend-mode:normal!important}
 </style>
 </head>
 <body>
@@ -495,12 +514,11 @@ fieldset.f{border:0;padding:0;margin:0}
 
 <header class="site-head">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="«Тушь», тату-студия — в начало"><b>Тушь</b><small>тату-студия · Казань</small></a>
+    <a class="logo" href="#top" aria-label="«Тушь», тату-студия — в начало"><img class="logo-img" src="img/logo-lettering.png" alt="Тушь" onerror="this.replaceWith(this.alt)"><small>тату-студия · Казань</small></a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню"><span></span><span></span><span></span></button>
     <nav class="nav" id="nav" aria-label="Разделы">
       <a href="#masters">Мастера</a>
       <a href="#works">Работы</a>
-      <a href="#flash">Флэш</a>
       <a href="#prices">Цены</a>
       <a href="#process">Процесс</a>
       <a href="#faq">Вопросы</a>
@@ -535,7 +553,7 @@ fieldset.f{border:0;padding:0;margin:0}
     <p class="slogan">Татуировки, которые <em>не&nbsp;стыдно носить</em> через двадцать лет.</p>
     <div class="hero-cta">
       <a class="btn btn--fill" href="#book">Записаться</a>
-      <a class="btn btn--ghost" href="#flash">Флэш-эскизы</a>
+      <a class="btn btn--ghost" href="#works">Смотреть работы</a>
     </div>
     <p class="hours cap"><span>Вт–вс 11:00–21:00</span><span>Пн выходной</span><span>Только по записи</span></p>
   </div>
@@ -547,7 +565,7 @@ fieldset.f{border:0;padding:0;margin:0}
   <div class="sec-head">
     <div>
       <p class="kicker cap">Четыре руки — четыре стиля</p>
-      <h2 class="title rv" id="masters-title">Мастера</h2>
+      <h2 class="title rv has-gt" id="masters-title"><img class="gt" src="img/t-masters.png" alt="Мастера" onerror="this.parentNode.classList.remove('has-gt');this.replaceWith(this.alt)"></h2>
     </div>
     <p class="rv">Выбирайте мастера по стилю: тонкая линия, плотный чёрный, цвет с жирным контуром или штрих и гравюра. Если не знаете, кто подойдёт, — подберём на консультации.</p>
   </div>
@@ -600,7 +618,7 @@ fieldset.f{border:0;padding:0;margin:0}
   <div class="sec-head">
     <div>
       <p class="kicker cap">Зажившие и свежие</p>
-      <h2 class="title rv" id="works-title">Работы</h2>
+      <h2 class="title rv has-gt" id="works-title"><img class="gt" src="img/t-works.png" alt="Работы" onerror="this.parentNode.classList.remove('has-gt');this.replaceWith(this.alt)"></h2>
     </div>
     <p class="rv">Шесть работ наших мастеров. Нажмите на фото, чтобы открыть крупно; листать можно стрелками на клавиатуре.</p>
   </div>
@@ -650,142 +668,14 @@ fieldset.f{border:0;padding:0;margin:0}
   </div>
 </section>
 
-<!-- ===== FLASH ===== -->
-<section id="flash" aria-labelledby="flash-title" style="padding-top:clamp(40px,6vw,100px)">
-  <div class="flash-stage stage">
-    <div class="glow" aria-hidden="true"></div>
-    <p class="giant rv" aria-hidden="true">Флэш</p>
-    <div class="float rv">
-      <div class="ph" aria-hidden="true"><span>фото: флаконы туши</span></div>
-      <img class="sil" src="img/ink-caps.jpg" alt="" aria-hidden="true" loading="lazy" data-par="0.08" onerror="this.remove()">
-      <img src="img/ink-caps.jpg" alt="Флаконы бордовой и чёрной туши, один опрокинут, всплеск в воздухе" loading="lazy" data-par="0.08" onload="this.parentNode.classList.add('ok')" onerror="this.remove()">
-    </div>
-    <div class="flash-copy">
-      <p class="kicker cap">Готовые эскизы · один раз</p>
-      <h2 class="title title--bone rv" id="flash-title">Флэш-эскизы</h2>
-      <p class="lead">Каждый рисунок набивается только один раз — после записи он снимается. Фиксированная цена, от&nbsp;4&nbsp;500&nbsp;₽.</p>
-    </div>
-  </div>
-  <div class="wrap">
-    <ul class="flash-grid">
-      <li class="flash rv" data-id="Ф-01" data-name="Кинжал" data-master="Вера Соколова">
-        <div class="flash-art"><svg viewBox="0 0 200 200" role="img" aria-label="Эскиз: кинжал">
-          <circle class="fr" cx="100" cy="24" r="9"/><circle class="s" cx="100" cy="24" r="9"/>
-          <rect class="s" x="93" y="34" width="14" height="30" rx="2"/>
-          <path class="s2" d="M93 41h14M93 48h14M93 55h14"/>
-          <path class="s" d="M58 66C78 61 122 61 142 66L142 74C122 70 78 70 58 74Z"/>
-          <circle class="fr" cx="54" cy="70" r="6"/><circle class="s" cx="54" cy="70" r="6"/>
-          <circle class="fr" cx="146" cy="70" r="6"/><circle class="s" cx="146" cy="70" r="6"/>
-          <path class="fd" d="M100 78L111 78L107 158L100 184L93 158L89 78Z"/>
-          <path class="s" d="M100 78L111 78L107 158L100 184L93 158L89 78Z"/>
-          <path class="s2" d="M100 84V168"/>
-                    <path class="fr" d="M101 186c3 4 4 7 0 9c-4-2-3-5 0-9z"/>
-        </svg></div>
-        <span class="stamp" aria-hidden="true">Забронирован</span>
-        <div class="flash-head"><h3 class="flash-name">Кинжал</h3><span class="flash-price">4 500 ₽</span></div>
-        <p class="flash-meta cap">Ф-01 · Вера · 8–10 см · предплечье, голень</p>
-        <button class="btn" type="button">Хочу этот</button>
-      </li>
-      <li class="flash rv" data-id="Ф-02" data-name="Готическая роза" data-master="Вера Соколова">
-        <div class="flash-art"><svg viewBox="0 0 200 200" role="img" aria-label="Эскиз: роза со стеблем">
-          <path class="fr" d="M60 86C58 120 82 132 100 132C118 132 142 120 140 86C126 96 112 98 100 98C88 98 74 96 60 86Z"/>
-          <path class="s" d="M60 86C58 120 82 132 100 132C118 132 142 120 140 86"/>
-          <path class="s" d="M60 86C52 64 70 46 90 52"/>
-          <path class="s" d="M140 86C148 64 130 46 110 52"/>
-          <path class="fd" d="M72 82C72 58 128 58 128 82C128 100 72 100 72 82Z"/>
-          <path class="s" d="M72 82C72 58 128 58 128 82C128 100 72 100 72 82Z"/>
-          <path class="s" d="M88 80C88 66 114 66 113 80C112 90 94 90 94 80C94 74 106 73 106 80"/>
-          <path class="s2" d="M60 86C74 96 88 98 100 98C112 98 126 96 140 86"/>
-          <path class="s" d="M100 132C98 150 104 168 100 192"/>
-          <path class="fd" d="M101 156C116 142 132 146 142 136C130 130 112 136 101 156Z"/>
-          <path class="s" d="M101 156C116 142 132 146 142 136C130 130 112 136 101 156Z"/>
-          <path class="fd" d="M100 172C86 162 72 166 60 158C72 150 90 156 100 172Z"/>
-          <path class="s" d="M100 172C86 162 72 166 60 158C72 150 90 156 100 172Z"/>
-          <path class="s2" d="M100 142l-7-3M102 164l7-3M100 184l-6-2"/>
-        </svg></div>
-        <span class="stamp" aria-hidden="true">Забронирован</span>
-        <div class="flash-head"><h3 class="flash-name">Готическая роза</h3><span class="flash-price">5 500 ₽</span></div>
-        <p class="flash-meta cap">Ф-02 · Вера · 10–12 см · плечо, бедро</p>
-        <button class="btn" type="button">Хочу этот</button>
-      </li>
-      <li class="flash rv" data-id="Ф-03" data-name="Сердце в шипах" data-master="Вера Соколова">
-        <div class="flash-art"><svg viewBox="0 0 200 200" role="img" aria-label="Эскиз: сердце в терновом венце с пламенем">
-          <path class="s2" d="M100 20v10M64 34l6 8M136 34l-6 8M40 62l9 4M160 62l-9 4" />
-          <path class="fr" d="M100 62C92 50 106 42 100 28C114 38 116 52 106 62Z"/>
-          <path class="s" d="M100 62C92 50 106 42 100 28C114 38 116 52 106 62"/>
-          <path class="fd" d="M100 176C44 136 40 84 68 72C86 64 98 76 100 88C102 76 114 64 132 72C160 84 156 136 100 176Z"/>
-          <path class="s" d="M100 176C44 136 40 84 68 72C86 64 98 76 100 88C102 76 114 64 132 72C160 84 156 136 100 176Z"/>
-          <path class="s2" d="M70 90C66 100 68 112 76 122" opacity=".8"/>
-          <path class="s" d="M36 116C64 98 132 132 164 106"/>
-          <path class="s" d="M36 104C68 122 130 92 164 118"/>
-          <path class="s2" d="M52 108l-4-8M76 108l2-9M100 112l-3 9M122 112l4-8M146 108l2 9M64 112l-5 7M134 110l5 7"/>
-        </svg></div>
-        <span class="stamp" aria-hidden="true">Забронирован</span>
-        <div class="flash-head"><h3 class="flash-name">Сердце в шипах</h3><span class="flash-price">6 000 ₽</span></div>
-        <p class="flash-meta cap">Ф-03 · Вера · 8 см · кисть, грудь</p>
-        <button class="btn" type="button">Хочу этот</button>
-      </li>
-      <li class="flash rv" data-id="Ф-04" data-name="Крест-орнамент" data-master="Тимур Насыров">
-        <div class="flash-art"><svg viewBox="0 0 200 200" role="img" aria-label="Эскиз: готический крест с трилистниками">
-          <path class="fd" d="M92 30h16v52h44v16h-44v74h-16v-74H48V82h44Z"/>
-          <path class="s" d="M92 30h16v52h44v16h-44v74h-16v-74H48V82h44Z"/>
-          <g class="s"><circle cx="100" cy="20" r="8"/><circle cx="90" cy="27" r="6"/><circle cx="110" cy="27" r="6"/>
-          <circle cx="160" cy="90" r="8"/><circle cx="153" cy="80" r="6"/><circle cx="153" cy="100" r="6"/>
-          <circle cx="40" cy="90" r="8"/><circle cx="47" cy="80" r="6"/><circle cx="47" cy="100" r="6"/>
-          <circle cx="100" cy="182" r="8"/><circle cx="90" cy="175" r="6"/><circle cx="110" cy="175" r="6"/></g>
-          <circle class="fr" cx="100" cy="90" r="20"/><circle class="s" cx="100" cy="90" r="20"/>
-          <circle class="s2" cx="100" cy="90" r="30"/>
-          <path class="fb" d="M100 78l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/>
-          <path class="s2" d="M100 36v40M100 104v66M54 90h26M120 90h26" opacity=".55"/>
-        </svg></div>
-        <span class="stamp" aria-hidden="true">Забронирован</span>
-        <div class="flash-head"><h3 class="flash-name">Крест-орнамент</h3><span class="flash-price">5 000 ₽</span></div>
-        <p class="flash-meta cap">Ф-04 · Тимур · 10 см · грудина, спина</p>
-        <button class="btn" type="button">Хочу этот</button>
-      </li>
-      <li class="flash rv" data-id="Ф-05" data-name="Змея" data-master="Артём Ким">
-        <div class="flash-art"><svg viewBox="0 0 200 200" role="img" aria-label="Эскиз: змея, изогнутая буквой S">
-          <path d="M56 182C126 184 156 150 112 128C70 108 44 84 78 64C100 52 122 52 136 40" fill="none" stroke="var(--bone)" stroke-width="20" stroke-linecap="round"/>
-          <path d="M56 182C126 184 156 150 112 128C70 108 44 84 78 64C100 52 122 52 136 40" fill="none" stroke="var(--bord)" stroke-width="15" stroke-linecap="round"/>
-          <path d="M56 182C126 184 156 150 112 128C70 108 44 84 78 64C100 52 122 52 136 40" fill="none" stroke="var(--bone)" stroke-width="1.4" stroke-dasharray="3 7" opacity=".8"/>
-          <path class="fr" d="M128 46C130 30 150 20 162 28C170 34 164 46 150 48C142 50 134 50 128 46Z"/>
-          <path class="s" d="M128 46C130 30 150 20 162 28C170 34 164 46 150 48C142 50 134 50 128 46Z"/>
-          <circle class="fb" cx="152" cy="33" r="2.6"/>
-          <path class="sr" d="M165 34l14-4M179 30l5-5M179 30l6 2"/>
-          <path class="s2" d="M40 180c6-2 10-2 16 2" />
-        </svg></div>
-        <span class="stamp" aria-hidden="true">Забронирован</span>
-        <div class="flash-head"><h3 class="flash-name">Змея</h3><span class="flash-price">6 500 ₽</span></div>
-        <p class="flash-meta cap">Ф-05 · Артём · 12–15 см · предплечье, голень</p>
-        <button class="btn" type="button">Хочу этот</button>
-      </li>
-      <li class="flash rv" data-id="Ф-06" data-name="Луна и звёзды" data-master="Лиля Гарипова">
-        <div class="flash-art"><svg viewBox="0 0 200 200" role="img" aria-label="Эскиз: полумесяц в круге из точек со звёздами">
-          <circle cx="100" cy="100" r="82" fill="none" stroke="var(--bone)" stroke-width="3" stroke-linecap="round" pathLength="60" stroke-dasharray="0 1"/>
-          <circle class="s2" cx="100" cy="100" r="70"/>
-          <path class="fd" d="M112 44A58 58 0 1 0 112 156A46 46 0 1 1 112 44Z"/>
-          <path class="s" d="M112 44A58 58 0 1 0 112 156A46 46 0 1 1 112 44Z"/>
-          <path class="s2" d="M74 74c-6 10-8 22-4 34M78 136c6 6 14 9 22 10" opacity=".7"/>
-          <path class="fr" d="M138 72l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/>
-          <path class="fb" d="M150 118l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
-          <path class="fb" d="M124 136l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5z"/>
-        </svg></div>
-        <span class="stamp" aria-hidden="true">Забронирован</span>
-        <div class="flash-head"><h3 class="flash-name">Луна и звёзды</h3><span class="flash-price">4 500 ₽</span></div>
-        <p class="flash-meta cap">Ф-06 · Лиля · 6–7 см · за ухом, запястье</p>
-        <button class="btn" type="button">Хочу этот</button>
-      </li>
-    </ul>
-    <p class="flash-note">Нажмите «Хочу этот» — эскиз подставится в форму записи вместе с мастером. После отправки заявки эскиз помечается как забронированный (демо).</p>
-  </div>
-</section>
+
 
 <!-- ===== PRICES (inversion) ===== -->
-<section class="sec light" id="prices" aria-labelledby="prices-title">
+<section class="sec" id="prices" aria-labelledby="prices-title">
   <div class="wrap price-wrap">
     <div class="price-side">
       <p class="kicker cap">Ориентиры</p>
-      <h2 class="title rv" id="prices-title">Цены</h2>
+      <h2 class="title rv has-gt" id="prices-title"><img class="gt" src="img/t-prices.png" alt="Цены" onerror="this.parentNode.classList.remove('has-gt');this.replaceWith(this.alt)"></h2>
       <p>Точную цену называет мастер на консультации — она зависит от размера, места и плотности работы.</p>
       <p>Бронь даты — предоплата 1 000 ₽, она идёт в счёт сеанса.</p>
       <p class="note">Цены для примера · демо-проект</p>
@@ -795,7 +685,6 @@ fieldset.f{border:0;padding:0;margin:0}
       <li><span class="pn">Мини-тату</span><span class="pd">до 5 см</span><span class="pv">от 3 000 ₽</span></li>
       <li><span class="pn">Час работы</span><span class="pd">средние и крупные работы</span><span class="pv">4 000 ₽</span></li>
       <li><span class="pn">Сеанс-день</span><span class="pd">до 6 часов</span><span class="pv">18 000 ₽</span></li>
-      <li><span class="pn">Флэш-эскиз</span><span class="pd">готовый рисунок, набивается один раз, фикс-цена</span><span class="pv">от 4 500 ₽</span></li>
       <li><span class="pn">Эскиз</span><span class="pd">при записи на сеанс</span><span class="pv">бесплатно</span></li>
       <li><span class="pn">Коррекция</span><span class="pd">в течение 2 месяцев</span><span class="pv">бесплатно</span></li>
     </ul>
@@ -804,22 +693,10 @@ fieldset.f{border:0;padding:0;margin:0}
 
 <!-- ===== PROCESS + CARE ===== -->
 <section id="process" aria-labelledby="process-title" style="padding-top:clamp(40px,6vw,90px)">
-  <div class="proc-stage stage">
-    <div class="proc-visual">
-      <div class="glow" aria-hidden="true"></div>
-      <p class="giant rv" aria-hidden="true">Ритуал</p>
-      <div class="float rv">
-        <div class="ph" aria-hidden="true"><span>фото: роза в брызгах</span></div>
-        <img class="sil" src="img/rose-splash.jpg" alt="" aria-hidden="true" loading="lazy" data-par="0.1" onerror="this.remove()">
-      <img src="img/rose-splash.jpg" alt="Тёмно-красная роза в брызгах бордовой туши" loading="lazy" data-par="0.1" onload="this.parentNode.classList.add('ok')" onerror="this.remove()">
-      </div>
-    </div>
-    <div class="proc-copy">
-      <p class="kicker cap">От идеи до заживления</p>
-      <h2 class="title title--bone rv" id="process-title">Как проходит</h2>
-      <p class="lead">Пять шагов без сюрпризов: цену и время вы знаете до сеанса, эскиз правим заранее.</p>
-    </div>
-    <p class="proc-aside cap">Одноразовые иглы и плёнки · стерильный инструмент</p>
+  <div class="wrap proc-head">
+    <p class="kicker cap">От заявки до зажившей татуировки</p>
+    <h2 class="title rv has-gt" id="process-title"><img class="gt" src="img/t-process.png" alt="Как проходит сеанс" onerror="this.parentNode.classList.remove('has-gt');this.replaceWith(this.alt)"></h2>
+    <p class="lead">Цену и время вы знаете заранее, эскиз правим до записи. В день сеанса: одноразовые иглы и плёнки, стерильный инструмент.</p>
   </div>
   <div class="wrap">
     <ol class="steps">
@@ -832,7 +709,7 @@ fieldset.f{border:0;padding:0;margin:0}
     <div class="care" id="care">
       <div class="care-side">
         <p class="kicker cap">После сеанса</p>
-        <h3 class="rv">Уход</h3>
+        <h3 class="rv has-gt"><img class="gt" src="img/t-care.png" alt="Уход" onerror="this.parentNode.classList.remove('has-gt');this.replaceWith(this.alt)"></h3>
         <p>Общие советы. Если мастер дал свои рекомендации — слушайте мастера.</p>
       </div>
       <ol class="care-list">
@@ -850,7 +727,7 @@ fieldset.f{border:0;padding:0;margin:0}
   <div class="faq-wrap">
     <div>
       <p class="kicker cap">Коротко и честно</p>
-      <h2 class="title rv" id="faq-title">Вопросы</h2>
+      <h2 class="title rv has-gt" id="faq-title"><img class="gt" src="img/t-faq.png" alt="Вопросы" onerror="this.parentNode.classList.remove('has-gt');this.replaceWith(this.alt)"></h2>
     </div>
     <div class="faq-list">
       <details><summary><span>Больно?</span><span class="pm" aria-hidden="true"></span></summary><p class="a">Зависит от места: рёбра и стопы чувствительнее, плечо и предплечье — легче.</p></details>
@@ -866,7 +743,7 @@ fieldset.f{border:0;padding:0;margin:0}
   <div class="wrap form-wrap">
     <div class="form-side">
       <p class="kicker cap">Заявка</p>
-      <h2 class="title rv" id="book-title">Запись</h2>
+      <h2 class="title rv has-gt" id="book-title"><img class="gt" src="img/t-book.png" alt="Запись" onerror="this.parentNode.classList.remove('has-gt');this.replaceWith(this.alt)"></h2>
       <p>Заполните заявку — мастер свяжется, обсудит идею и назначит консультацию.</p>
       <p class="cap">Поля со <span class="req">*</span> обязательны</p>
     </div>
@@ -967,7 +844,7 @@ fieldset.f{border:0;padding:0;margin:0}
     <div class="foot-info">
       <div>
         <p class="kicker cap">Казань, центр</p>
-        <h2 class="title rv" id="contacts-title">Контакты</h2>
+        <h2 class="title rv has-gt" id="contacts-title"><img class="gt" src="img/t-contacts.png" alt="Контакты" onerror="this.parentNode.classList.remove('has-gt');this.replaceWith(this.alt)"></h2>
       </div>
       <dl class="foot-dl">
         <div><dt class="cap">Адрес</dt><dd>Казань, центр (адрес для демо)</dd></div>
