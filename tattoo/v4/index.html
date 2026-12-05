@@ -430,6 +430,53 @@ h2{letter-spacing:-.01em}
 #book .seg input:checked + span{background:var(--bord);color:var(--text);border-color:var(--bord-2)}
 .care{background:linear-gradient(180deg,rgba(122,31,43,.28),rgba(122,31,43,.06))}
 .type .pic,.work .pic{box-shadow:0 0 0 1px rgba(217,163,169,.12)}
+
+/* --- уровни мастеров пирсинга --- */
+.piercers{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.piercers .side{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:16px 48px;align-items:end;margin-bottom:12px}
+.piercers .side p,.piercers .side .btn{margin-top:0}
+.piercer{position:relative;padding:0 0 4px}
+.piercer .pic{position:relative}
+.badge{position:absolute;left:0;top:18px;z-index:2;display:flex;align-items:center;gap:10px;padding:8px 18px 8px 14px;font:500 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--text);background:rgba(17,10,12,.78);clip-path:polygon(0 0,100% 0,calc(100% - 10px) 50%,100% 100%,0 100%)}
+.badge b{font:400 18px/1 var(--serif);color:var(--rose);letter-spacing:0}
+.lv3 .badge{background:linear-gradient(90deg,#8e2633,#6e1a26)}
+.lv3 .badge b{color:var(--text)}
+.lv3 .pic{box-shadow:0 0 0 1px var(--bord-2),0 0 60px rgba(160,40,56,.35)}
+.piercer .p-role{color:var(--rose)!important;font-size:14px;letter-spacing:.04em}
+.p-prices{list-style:none;margin:16px 0 6px;padding:0;border-top:1px solid var(--line)}
+.p-prices li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.p-prices b{font:400 17px/1.3 var(--serif);color:var(--text)}
+.lvl{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:22px}
+.lvl-l{font-size:14px;color:var(--mute);margin-right:6px}
+.lvl-b{display:inline-flex;align-items:center;gap:8px;padding:10px 22px;background:rgba(255,255,255,.03);border:0;color:var(--soft);font:400 15px/1 var(--sans);cursor:pointer;clip-path:polygon(10px 0,calc(100% - 10px) 0,100% 50%,calc(100% - 10px) 100%,10px 100%,0 50%);box-shadow:inset 0 0 0 1px var(--line)}
+.lvl-b b{font:400 16px/1 var(--serif);color:var(--rose)}
+.lvl-b small{font-size:12px;color:var(--mute)}
+.lvl-b[aria-pressed="true"]{background:linear-gradient(180deg,#9a2a39,#6e1a26);color:var(--text)}
+.lvl-b[aria-pressed="true"] b,.lvl-b[aria-pressed="true"] small{color:var(--text)}
+.price.na{font-size:14px!important;font-family:var(--sans)!important;color:var(--mute)!important}
+@media (max-width:900px){.piercers{grid-template-columns:1fr 1fr!important}.piercers .side{grid-template-columns:1fr}}
+@media (max-width:640px){.piercers{grid-template-columns:1fr!important}}
+
+/* --- каталоги в стиле сайта --- */
+.types{gap:clamp(28px,3vw,40px)!important}
+.type{position:relative;padding:14px 14px 22px;background:linear-gradient(180deg,rgba(122,31,43,.16),rgba(17,10,12,0) 70%);box-shadow:inset 0 0 0 1px rgba(217,163,169,.16);transition:box-shadow .25s,background .25s}
+.type:hover{box-shadow:inset 0 0 0 1px rgba(217,163,169,.45);background:linear-gradient(180deg,rgba(142,38,51,.28),rgba(17,10,12,0) 75%)}
+.type::before,.type::after{content:"✠";position:absolute;top:-9px;font-size:13px;color:var(--bord-2);background:var(--bg);padding:0 6px;line-height:18px}
+.type::before{left:14px}.type::after{right:14px}
+.type .pic{box-shadow:none!important}
+.type .pic img{filter:saturate(.92) contrast(1.03)}
+.t-num{position:absolute;left:12px;bottom:10px;z-index:2;font:400 22px/1 var(--serif);color:var(--text);text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.type-row,.type .t-desc,.type-dl,.type .btn{margin-left:6px;margin-right:6px}
+.type h3{color:var(--text)!important}
+.type .price{color:var(--rose)!important}
+.t-desc{margin-top:8px;font-size:15px;color:var(--soft)}
+.type-dl div{border-top:1px solid rgba(217,163,169,.14)!important}
+.type-dl dt{color:var(--mute)!important}.type-dl dd{color:var(--text)!important}
+.filters{border-bottom:1px solid rgba(217,163,169,.18)!important}
+.flt{color:var(--soft)!important}.flt:hover{color:var(--text)!important}
+.flt[aria-pressed="true"]{color:var(--text)!important;border-bottom-color:var(--rose)!important}
+.flt-count{color:var(--mute)!important}
+#tcatalog{background:radial-gradient(55% 55% at 100% 10%,rgba(142,38,51,.34),transparent 70%),radial-gradient(45% 45% at 0% 95%,rgba(122,31,43,.24),transparent 70%),var(--bg)!important}
 </style>
 </head>
 <body>
@@ -442,6 +489,7 @@ h2{letter-spacing:-.01em}
     <nav class="nav" id="nav" aria-label="Разделы">
       <a href="#masters">Тату-мастера</a>
       <a href="#works">Работы</a>
+      <a href="#tcatalog">Каталог</a>
       <a href="#piercing">Пирсинг</a>
       <a href="#prices">Цены</a>
       <a href="#process">Как проходит сеанс</a>
@@ -582,6 +630,69 @@ h2{letter-spacing:-.01em}
   </div>
 </section>
 
+<!-- ===== TATTOO CATALOG ===== -->
+<section class="sec cat" id="tcatalog" aria-labelledby="tcat-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="kicker">Каталог тату</p><h2 class="rv" id="tcat-title">Что набиваем</h2></div>
+      <p class="rv">Шесть направлений студии с ориентиром по цене и времени. Точную стоимость мастер назовёт на консультации, эскиз бесплатно при записи.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Фильтр каталога тату">
+      <button type="button" class="flt" data-filter="all" aria-pressed="true">Все</button>
+      <button type="button" class="flt" data-filter="fine" aria-pressed="false">Тонкая линия</button>
+      <button type="button" class="flt" data-filter="black" aria-pressed="false">Чёрный</button>
+      <button type="button" class="flt" data-filter="color" aria-pressed="false">Цвет</button>
+      <button type="button" class="flt" data-filter="big" aria-pressed="false">Крупные</button>
+      <span class="flt-count" aria-live="polite">6 позиций</span>
+    </div>
+    <ul class="types">
+      <li class="type" data-group="fine">
+        <div class="pic"><div class="ph" aria-hidden="true">фото работы</div><img src="img/c-mini.jpg" alt="Мини-тату: пример работы" loading="lazy" onerror="this.remove()"><span class="t-num">Ⅰ</span></div>
+        <div class="type-row"><h3>Мини-тату</h3><span class="price">от 3 000 ₽</span></div>
+        <p class="t-desc">Маленький символ, надпись или знак. Готовые мини-эскизы можно взять как есть.</p>
+        <dl class="type-dl"><div><dt>Размер</dt><dd>до 5 см</dd></div><div><dt>Время</dt><dd>около часа</dd></div><div><dt>Мастер</dt><dd>Лиля</dd></div></dl>
+        <button class="btn" type="button" data-service="tattoo" data-master="Лиля Гарипова">Записаться<span class="vh">: мини-тату</span></button>
+      </li>
+      <li class="type" data-group="fine">
+        <div class="pic"><div class="ph" aria-hidden="true">фото работы</div><img src="img/c-fineline.jpg" alt="Файнлайн: пример работы" loading="lazy" onerror="this.remove()"><span class="t-num">Ⅱ</span></div>
+        <div class="type-row"><h3>Файнлайн</h3><span class="price">от 5 000 ₽</span></div>
+        <p class="t-desc">Тонкая линия: ветки, цветы, созвездия. Легкий цвет по желанию.</p>
+        <dl class="type-dl"><div><dt>Размер</dt><dd>5–15 см</dd></div><div><dt>Время</dt><dd>2–3 часа</dd></div><div><dt>Мастер</dt><dd>Лиля</dd></div></dl>
+        <button class="btn" type="button" data-service="tattoo" data-master="Лиля Гарипова">Записаться<span class="vh">: файнлайн</span></button>
+      </li>
+      <li class="type" data-group="black">
+        <div class="pic"><div class="ph" aria-hidden="true">фото работы</div><img src="img/c-blackwork.jpg" alt="Блэкворк и орнамент: пример работы" loading="lazy" onerror="this.remove()"><span class="t-num">Ⅲ</span></div>
+        <div class="type-row"><h3>Блэкворк и орнамент</h3><span class="price">от 8 000 ₽</span></div>
+        <p class="t-desc">Плотный чёрный, готический и татарский орнамент, браслеты и перекрытия.</p>
+        <dl class="type-dl"><div><dt>Размер</dt><dd>от 10 см</dd></div><div><dt>Время</dt><dd>3–6 часов</dd></div><div><dt>Мастер</dt><dd>Тимур</dd></div></dl>
+        <button class="btn" type="button" data-service="tattoo" data-master="Тимур Насыров">Записаться<span class="vh">: блэкворк и орнамент</span></button>
+      </li>
+      <li class="type" data-group="black">
+        <div class="pic"><div class="ph" aria-hidden="true">фото работы</div><img src="img/c-graphic.jpg" alt="Графика и гравюра: пример работы" loading="lazy" onerror="this.remove()"><span class="t-num">Ⅳ</span></div>
+        <div class="type-row"><h3>Графика и гравюра</h3><span class="price">от 7 000 ₽</span></div>
+        <p class="t-desc">Штрих и точка как в старой гравюре: животные, черепа, анатомия.</p>
+        <dl class="type-dl"><div><dt>Размер</dt><dd>от 10 см</dd></div><div><dt>Время</dt><dd>3–5 часов</dd></div><div><dt>Мастер</dt><dd>Артём</dd></div></dl>
+        <button class="btn" type="button" data-service="tattoo" data-master="Артём Ким">Записаться<span class="vh">: графика и гравюра</span></button>
+      </li>
+      <li class="type" data-group="color">
+        <div class="pic"><div class="ph" aria-hidden="true">фото работы</div><img src="img/c-neotrad.jpg" alt="Неотрадишнл в цвете: пример работы" loading="lazy" onerror="this.remove()"><span class="t-num">Ⅴ</span></div>
+        <div class="type-row"><h3>Неотрадишнл в цвете</h3><span class="price">от 9 000 ₽</span></div>
+        <p class="t-desc">Жирный контур, насыщенный бордовый и красный, розы, кинжалы, сердца.</p>
+        <dl class="type-dl"><div><dt>Размер</dt><dd>от 10 см</dd></div><div><dt>Время</dt><dd>4–6 часов</dd></div><div><dt>Мастер</dt><dd>Вера</dd></div></dl>
+        <button class="btn" type="button" data-service="tattoo" data-master="Вера Соколова">Записаться<span class="vh">: неотрадишнл в цвете</span></button>
+      </li>
+      <li class="type" data-group="big">
+        <div class="pic"><div class="ph" aria-hidden="true">фото работы</div><img src="img/c-sleeve.jpg" alt="Рукав и крупные работы: пример работы" loading="lazy" onerror="this.remove()"><span class="t-num">Ⅵ</span></div>
+        <div class="type-row"><h3>Рукав и крупные работы</h3><span class="price">от 18 000 ₽ / сеанс</span></div>
+        <p class="t-desc">Цельная композиция на всю зону. Эскиз рисуем под анатомию, цена за сеанс-день.</p>
+        <dl class="type-dl"><div><dt>Размер</dt><dd>рука, спина, бедро</dd></div><div><dt>Время</dt><dd>4–8 сеансов</dd></div><div><dt>Мастер</dt><dd>Тимур, Артём</dd></div></dl>
+        <button class="btn" type="button" data-service="tattoo" data-master="Не знаю, подберите">Записаться<span class="vh">: рукав и крупные работы</span></button>
+      </li>
+    </ul>
+    <p class="note p-note">Цены для примера, демо-проект.</p>
+  </div>
+</section>
+
 <!-- ===== PIERCING ===== -->
 <section class="sec s-b" id="piercing" aria-labelledby="piercing-title">
   <svg class="sec-rose" aria-hidden="true" viewBox="-100 -100 200 200"><g fill="none" stroke="currentColor" stroke-width=".6"><circle r="98"/><circle r="90"/><circle r="40"/><circle r="14"/><use href="#petal" transform="rotate(0)"/><use href="#petal" transform="rotate(30)"/><use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(150)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(210)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(270)"/><use href="#petal" transform="rotate(300)"/><use href="#petal" transform="rotate(330)"/></g></svg>
@@ -599,46 +710,52 @@ h2{letter-spacing:-.01em}
       </div>
     </div>
 
+    <div class="lvl" role="group" aria-label="Уровень мастера">
+      <span class="lvl-l">Цены у мастера:</span>
+      <button type="button" class="lvl-b" data-lvl="0" aria-pressed="false"><b>Ⅰ</b> Начинающий<small>−30%</small></button>
+      <button type="button" class="lvl-b" data-lvl="1" aria-pressed="true"><b>Ⅱ</b> Мастер<small>базовая</small></button>
+      <button type="button" class="lvl-b" data-lvl="2" aria-pressed="false"><b>Ⅲ</b> Профи<small>+40%</small></button>
+    </div>
     <div class="filters" role="group" aria-label="Фильтр проколов">
       <button type="button" class="flt" data-filter="all" aria-pressed="true">Все</button>
       <button type="button" class="flt" data-filter="ear" aria-pressed="false">Ухо</button>
       <button type="button" class="flt" data-filter="face" aria-pressed="false">Лицо</button>
-      <span class="flt-count" id="fltCount" aria-live="polite">6 позиций</span>
+      <span class="flt-count" aria-live="polite">6 позиций</span>
     </div>
     <ul class="types" id="types">
       <li class="type" data-group="ear">
         <div class="pic"><div class="ph" aria-hidden="true">фото прокола</div><img src="img/p-lobe.jpg" alt="Пирсинг мочки уха, титановый лабрет" loading="lazy" onerror="this.remove()"></div>
-        <div class="type-row"><h3>Мочка</h3><span class="price">от 1 500 ₽</span></div>
+        <div class="type-row"><h3>Мочка</h3><span class="price" data-p="1000,1500,2100">от 1 500 ₽</span></div>
         <dl class="type-dl"><div><dt>Заживление</dt><dd>примерно 6–8 недель</dd></div><div><dt>В комплекте</dt><dd>Титановый лабрет с плоской застёжкой</dd></div></dl>
         <button class="btn" type="button" data-service="piercing" data-ptype="Мочка">Записаться<span class="vh">: мочка</span></button>
       </li>
       <li class="type" data-group="ear">
         <div class="pic"><div class="ph" aria-hidden="true">фото прокола</div><img src="img/p-helix.jpg" alt="Пирсинг хеликса, верхний хрящ уха" loading="lazy" onerror="this.remove()"></div>
-        <div class="type-row"><h3>Хеликс</h3><span class="price">от 2 500 ₽</span></div>
+        <div class="type-row"><h3>Хеликс</h3><span class="price" data-p="1800,2500,3500">от 2 500 ₽</span></div>
         <dl class="type-dl"><div><dt>Заживление</dt><dd>примерно 3–6 месяцев</dd></div><div><dt>В комплекте</dt><dd>Титановый лабрет</dd></div></dl>
         <button class="btn" type="button" data-service="piercing" data-ptype="Хеликс">Записаться<span class="vh">: хеликс</span></button>
       </li>
       <li class="type" data-group="ear">
         <div class="pic"><div class="ph" aria-hidden="true">фото прокола</div><img src="img/p-tragus.jpg" alt="Пирсинг трагуса" loading="lazy" onerror="this.remove()"></div>
-        <div class="type-row"><h3>Трагус</h3><span class="price">от 2 500 ₽</span></div>
+        <div class="type-row"><h3>Трагус</h3><span class="price" data-p="1800,2500,3500">от 2 500 ₽</span></div>
         <dl class="type-dl"><div><dt>Заживление</dt><dd>примерно 3–6 месяцев</dd></div><div><dt>В комплекте</dt><dd>Титановый лабрет</dd></div></dl>
         <button class="btn" type="button" data-service="piercing" data-ptype="Трагус">Записаться<span class="vh">: трагус</span></button>
       </li>
       <li class="type" data-group="ear">
         <div class="pic"><div class="ph" aria-hidden="true">фото прокола</div><img src="img/p-industrial.jpg" alt="Пирсинг индастриал, штанга через верхний хрящ" loading="lazy" onerror="this.remove()"></div>
-        <div class="type-row"><h3>Индастриал</h3><span class="price">от 3 500 ₽</span></div>
+        <div class="type-row"><h3>Индастриал</h3><span class="price" data-p="0,3500,4900">от 3 500 ₽</span></div>
         <dl class="type-dl"><div><dt>Заживление</dt><dd>примерно 3–6 месяцев</dd></div><div><dt>В комплекте</dt><dd>Титановая штанга</dd></div></dl>
         <button class="btn" type="button" data-service="piercing" data-ptype="Индастриал">Записаться<span class="vh">: индастриал</span></button>
       </li>
       <li class="type" data-group="face">
         <div class="pic"><div class="ph" aria-hidden="true">фото прокола</div><img src="img/p-nostril.jpg" alt="Пирсинг крыла носа" loading="lazy" onerror="this.remove()"></div>
-        <div class="type-row"><h3>Нос (крыло)</h3><span class="price">от 2 500 ₽</span></div>
+        <div class="type-row"><h3>Нос (крыло)</h3><span class="price" data-p="1800,2500,3500">от 2 500 ₽</span></div>
         <dl class="type-dl"><div><dt>Заживление</dt><dd>примерно 2–4 месяца</dd></div><div><dt>В комплекте</dt><dd>Титановый нострил-лабрет</dd></div></dl>
         <button class="btn" type="button" data-service="piercing" data-ptype="Нос (крыло)">Записаться<span class="vh">: нос (крыло)</span></button>
       </li>
       <li class="type" data-group="face">
         <div class="pic"><div class="ph" aria-hidden="true">фото прокола</div><img src="img/p-septum.jpg" alt="Пирсинг септума, кольцо-кликер" loading="lazy" onerror="this.remove()"></div>
-        <div class="type-row"><h3>Септум</h3><span class="price">от 3 000 ₽</span></div>
+        <div class="type-row"><h3>Септум</h3><span class="price" data-p="0,3000,4200">от 3 000 ₽</span></div>
         <dl class="type-dl"><div><dt>Заживление</dt><dd>примерно 1–3 месяца</dd></div><div><dt>В комплекте</dt><dd>Титановое кольцо-кликер</dd></div></dl>
         <button class="btn" type="button" data-service="piercing" data-ptype="Септум">Записаться<span class="vh">: септум</span></button>
       </li>
@@ -648,22 +765,34 @@ h2{letter-spacing:-.01em}
     <div class="piercers">
       <div class="side rv">
         <h3 class="big">Мастера пирсинга</h3>
-        <p>Расскажут, какой прокол подойдёт к форме уха, подберут украшение и объяснят уход.</p>
+        <p>Три уровня, три цены. Начинающий мастер работает под присмотром старшего и берёт дешевле. Сложные проколы хряща делает только профи.</p>
         <button class="btn" type="button" data-service="piercing" data-master="">Записаться на пирсинг</button>
       </div>
-      <article class="piercer rv">
-        <div class="pic"><div class="ph" aria-hidden="true">портрет мастера</div><img src="img/master-dina.jpg" alt="Портрет мастера пирсинга Дины Хайруллиной" loading="lazy" onerror="this.remove()"></div>
+      <article class="piercer rv lv1">
+        <div class="pic"><div class="ph" aria-hidden="true">портрет мастера</div><img src="img/master-alina.jpg" alt="Портрет мастера пирсинга Алины Сафиной" loading="lazy" onerror="this.remove()"><span class="badge"><b>Ⅰ</b>Начинающий</span></div>
+        <h4>Алина Сафина</h4>
+        <p class="p-role">Мочка, хеликс, трагус, крыло носа</p>
+        <p>Первый год в студии, каждый прокол проверяет старший мастер.</p>
+        <ul class="p-prices"><li><span>Мочка</span><b>от 1 000 ₽</b></li><li><span>Хеликс</span><b>от 1 800 ₽</b></li><li><span>Септум</span><b>не делает</b></li></ul>
+        <button class="link" type="button" data-service="piercing" data-master="Алина Сафина">Записаться к Алине</button>
+      </article>
+      <article class="piercer rv lv2">
+        <div class="pic"><div class="ph" aria-hidden="true">портрет мастера</div><img src="img/master-dina.jpg" alt="Портрет мастера пирсинга Дины Хайруллиной" loading="lazy" onerror="this.remove()"><span class="badge"><b>Ⅱ</b>Мастер</span></div>
         <h4>Дина Хайруллина</h4>
-        <p>Пирсинг уха и лица</p>
+        <p class="p-role">Пирсинг уха и лица</p>
+        <p>Подберёт прокол под анатомию уха и соберёт композицию из нескольких.</p>
+        <ul class="p-prices"><li><span>Мочка</span><b>от 1 500 ₽</b></li><li><span>Хеликс</span><b>от 2 500 ₽</b></li><li><span>Септум</span><b>от 3 000 ₽</b></li></ul>
         <button class="link" type="button" data-service="piercing" data-master="Дина Хайруллина">Записаться к Дине</button>
       </article>
-      <article class="piercer rv">
-        <div class="pic"><div class="ph" aria-hidden="true">портрет мастера</div><img src="img/master-mark.jpg" alt="Портрет мастера пирсинга Марка Ветрова" loading="lazy" onerror="this.remove()"></div>
+      <article class="piercer rv lv3">
+        <div class="pic"><div class="ph" aria-hidden="true">портрет мастера</div><img src="img/master-mark.jpg" alt="Портрет мастера пирсинга Марка Ветрова" loading="lazy" onerror="this.remove()"><span class="badge"><b>Ⅲ</b>Профи</span></div>
         <h4>Марк Ветров</h4>
-        <p>Пирсинг, сложные проколы хряща</p>
+        <p class="p-role">Сложные проколы хряща</p>
+        <p>Индастриал, конч, рук, дейс и проколы, за которые не берутся другие. Переделывает чужие неудачные.</p>
+        <ul class="p-prices"><li><span>Мочка</span><b>от 2 100 ₽</b></li><li><span>Хеликс</span><b>от 3 500 ₽</b></li><li><span>Индастриал</span><b>от 4 900 ₽</b></li></ul>
         <button class="link" type="button" data-service="piercing" data-master="Марк Ветров">Записаться к Марку</button>
       </article>
-    </div>
+</div>
   </div>
 </section>
 
@@ -950,13 +1079,15 @@ h2{letter-spacing:-.01em}
   });
 
   /* piercing filter */
-  var flts = document.querySelectorAll('.flt'), types = document.querySelectorAll('.type'), fc = document.getElementById('fltCount');
-  flts.forEach(function(b){
-    b.addEventListener('click', function(){
-      var g = b.dataset.filter, n = 0;
-      flts.forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-      types.forEach(function(t){ var show = g === 'all' || t.dataset.group === g; t.hidden = !show; if (show) n++; });
-      fc.textContent = n + (n === 1 ? ' позиция' : n < 5 ? ' позиции' : ' позиций');
+  document.querySelectorAll('.filters').forEach(function(box){
+    var root = box.closest('section'), flts = box.querySelectorAll('.flt'), types = root.querySelectorAll('.type'), fc = box.querySelector('.flt-count');
+    flts.forEach(function(b){
+      b.addEventListener('click', function(){
+        var g = b.dataset.filter, n = 0;
+        flts.forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        types.forEach(function(t){ var show = g === 'all' || t.dataset.group === g; t.hidden = !show; if (show) n++; });
+        fc.textContent = n + (n === 1 ? ' позиция' : n < 5 ? ' позиции' : ' позиций');
+      });
     });
   });
 
@@ -965,7 +1096,7 @@ h2{letter-spacing:-.01em}
   var master = document.getElementById('f-master'), style = document.getElementById('f-style'), ptype = document.getElementById('f-ptype'), idea = document.getElementById('f-idea');
   var MASTERS = {
     tattoo: ['Лиля Гарипова','Тимур Насыров','Вера Соколова','Артём Ким'],
-    piercing: ['Дина Хайруллина','Марк Ветров']
+    piercing: ['Алина Сафина','Дина Хайруллина','Марк Ветров']
   };
   function service(){ return form.querySelector('input[name=service]:checked').value; }
   function setService(s){
@@ -1099,6 +1230,12 @@ h2{letter-spacing:-.01em}
   });
   setService('tattoo');
 })();
+</script>
+<script>
+(function(){var b=document.querySelectorAll('.lvl-b'),ps=document.querySelectorAll('.price[data-p]');
+function fmt(n){return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0')}
+b.forEach(function(x){x.addEventListener('click',function(){var l=+x.dataset.lvl;b.forEach(function(y){y.setAttribute('aria-pressed',y===x)});
+ps.forEach(function(p){var v=+p.dataset.p.split(',')[l];if(v){p.textContent='от '+fmt(v)+' ₽';p.classList.remove('na')}else{p.textContent='у Ⅱ и Ⅲ уровня';p.classList.add('na')}})})})})();
 </script>
 </body>
 </html>

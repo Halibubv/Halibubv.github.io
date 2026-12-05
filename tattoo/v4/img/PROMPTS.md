@@ -80,3 +80,22 @@ Photograph of a man's back and shoulder with a large abstract liquid blackwork t
 
 ## work-6.jpg — 4:5 (vertical)
 Close-up photograph of a woman's inner forearm with a delicate fineline tattoo: a single iris flower with soft violet and pale blue shading, thin black linework, a small crescent moon and dotwork constellation, thin vertical lines ending in a tiny diamond. Moody low-key light, soft wine-red rim light, near-black background, skin texture, film grain, editorial. No text.
+## master-alina.jpg — 4:5 (vertical)
+Portrait photograph of a young Tatar woman piercer, about 22 years old, friendly shy smile, long straight dark hair, small septum ring and several ear piercings, black scrub top, standing in a modern tattoo studio with graphite microcement walls, a deep burgundy velvet sofa and green plants softly blurred behind, natural soft window light plus warm practical lights, editorial, realistic skin, film grain. No text, no logos.
+## c-mini.jpg — 4:3 (horizontal)
+Close-up photograph of a tiny fineline tattoo on a wrist: a small crescent moon with three dots, very thin black lines, healed. Moody low-key studio light, deep burgundy wine-red rim light, near-black background, realistic skin texture, film grain, editorial close-up. No text, no letters.
+
+## c-fineline.jpg — 4:3 (horizontal)
+Close-up photograph of a delicate fineline botanical tattoo on a forearm: a thin wild rose branch with leaves, single-needle black lines and soft grey shading. Moody low-key studio light, deep burgundy wine-red rim light, near-black background, realistic skin texture, film grain, editorial close-up. No text, no letters.
+
+## c-blackwork.jpg — 4:3 (horizontal)
+Close-up photograph of a bold blackwork tattoo band around an upper arm: solid black gothic ornament with pointed arches and sharp thorns, crisp edges. Moody low-key studio light, deep burgundy wine-red rim light, near-black background, realistic skin texture, film grain, editorial close-up. No text, no letters.
+
+## c-graphic.jpg — 4:3 (horizontal)
+Close-up photograph of an engraving-style black ink tattoo of a moth with a skull pattern on the chest, fine hatching and stippling. Moody low-key studio light, deep burgundy wine-red rim light, near-black background, realistic skin texture, film grain, editorial close-up. No text, no letters.
+
+## c-neotrad.jpg — 4:3 (horizontal)
+Close-up photograph of a neo-traditional color tattoo on a calf: a dark red peony with a black dagger, bold black outlines, deep red and burgundy colors. Moody low-key studio light, deep burgundy wine-red rim light, near-black background, realistic skin texture, film grain, editorial close-up. No text, no letters.
+
+## c-sleeve.jpg — 4:3 (horizontal)
+Photograph of a full black and grey sleeve tattoo on a man's arm: dark gothic composition with cathedral arches, roses and smoke, smooth shading. Moody low-key studio light, deep burgundy wine-red rim light, near-black background, realistic skin texture, film grain, editorial close-up. No text, no letters.
