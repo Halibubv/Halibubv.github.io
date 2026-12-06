@@ -6,7 +6,7 @@
  "webapp": {
   "enabled": true,
   "button": "📱 Открыть приложение",
-  "accent": "#b08d57",
+  "accent": "#9a7b55",
   "tagline": "Стрижки и бороды в центре Казани",
   "emoji": "💈"
  },

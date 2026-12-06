@@ -6,7 +6,7 @@
  "webapp": {
   "enabled": true,
   "button": "📱 Открыть приложение",
-  "accent": "#e4572e",
+  "accent": "#c2410c",
   "tagline": "Дровяная пицца навынос · 11:00–23:00",
   "emoji": "🍕"
  },

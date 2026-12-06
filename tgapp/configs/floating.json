@@ -6,7 +6,7 @@
  "webapp": {
   "enabled": true,
   "button": "📱 Открыть приложение",
-  "accent": "#3a7bd5",
+  "accent": "#3b6ea8",
   "tagline": "Флоатинг — час полной невесомости",
   "emoji": "🌊"
  },
