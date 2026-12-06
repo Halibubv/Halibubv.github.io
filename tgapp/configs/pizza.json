@@ -1,0 +1,159 @@
+{
+ "name": "Пиццерия «Печь»",
+ "about": "<b>Пиццерия «Печь»</b>\n📍 Казань, (адрес)\n🕘 11:00–23:00\n📞 +7 (900) 000-00-00\n",
+ "contacts": "+7 (900) 000-00-00",
+ "currency": "₽",
+ "webapp": {
+  "enabled": true,
+  "button": "📱 Открыть приложение",
+  "accent": "#e4572e",
+  "tagline": "Дровяная пицца навынос · 11:00–23:00",
+  "emoji": "🍕"
+ },
+ "catalog": {
+  "button": "🍕 Меню",
+  "intro": "Что будете заказывать?",
+  "min_order": 500,
+  "order_name": "Заказ навынос",
+  "checkout_questions": [
+   {
+    "key": "name",
+    "label": "Имя",
+    "text": "Как к вам обращаться?",
+    "type": "text"
+   },
+   {
+    "key": "phone",
+    "label": "Телефон",
+    "text": "Номер телефона:",
+    "type": "phone"
+   },
+   {
+    "key": "when",
+    "label": "Когда заберёте",
+    "text": "Когда заберёте заказ?",
+    "choices": [
+     "Как можно скорее",
+     "Через 30 мин",
+     "Через 1 час",
+     "Напишу время"
+    ],
+    "type": "choice"
+   },
+   {
+    "key": "comment",
+    "label": "Комментарий",
+    "text": "Комментарий к заказу (без лука, нарезать на 8...)?",
+    "optional": true,
+    "type": "text"
+   }
+  ],
+  "categories": [
+   {
+    "name": "🍕 Пицца 30 см",
+    "description": null,
+    "items": [
+     {
+      "id": "margo",
+      "name": "Маргарита",
+      "price": 590,
+      "description": "Томаты, моцарелла, базилик",
+      "emoji": "🍕"
+     },
+     {
+      "id": "pepp",
+      "name": "Пепперони",
+      "price": 690,
+      "description": "Пепперони, моцарелла, томатный соус",
+      "emoji": "🍕"
+     },
+     {
+      "id": "four",
+      "name": "Четыре сыра",
+      "price": 750,
+      "description": "Моцарелла, дорблю, пармезан, чеддер",
+      "emoji": "🧀"
+     },
+     {
+      "id": "bbq",
+      "name": "Барбекю",
+      "price": 790,
+      "description": "Курица, бекон, лук, соус барбекю",
+      "emoji": "🍖"
+     }
+    ]
+   },
+   {
+    "name": "🥗 Закуски",
+    "description": null,
+    "items": [
+     {
+      "id": "wings",
+      "name": "Крылышки BBQ, 8 шт.",
+      "price": 420,
+      "emoji": "🍗"
+     },
+     {
+      "id": "fries",
+      "name": "Картофель фри",
+      "price": 190,
+      "emoji": "🍟"
+     },
+     {
+      "id": "caesar",
+      "name": "Цезарь с курицей",
+      "price": 380,
+      "emoji": "🥗"
+     }
+    ]
+   },
+   {
+    "name": "🥤 Напитки",
+    "description": null,
+    "items": [
+     {
+      "id": "cola",
+      "name": "Кола 0,5",
+      "price": 130,
+      "emoji": "🥤"
+     },
+     {
+      "id": "lemon",
+      "name": "Домашний лимонад 0,4",
+      "price": 220,
+      "emoji": "🍋"
+     }
+    ]
+   }
+  ]
+ },
+ "forms": [
+  {
+   "id": "feedback",
+   "button": "💬 Отзыв",
+   "title": "Отзыв",
+   "intro": null,
+   "questions": [
+    {
+     "key": "score",
+     "label": "Оценка",
+     "text": "Как вам наша пицца?",
+     "choices": [
+      "Отлично 😍",
+      "Хорошо 🙂",
+      "Так себе 😐",
+      "Плохо 🙁"
+     ],
+     "type": "choice"
+    },
+    {
+     "key": "text",
+     "label": "Отзыв",
+     "text": "Пара слов (необязательно):",
+     "optional": true,
+     "type": "text"
+    }
+   ]
+  }
+ ]
+}
