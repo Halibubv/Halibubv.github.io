@@ -1,0 +1,137 @@
+{
+ "name": "Студия «Пример»",
+ "about": "<b>Студия «Пример»</b>\n📍 Казань, ул. Баумана, 1\n🕘 Ежедневно 10:00–21:00\n📞 +7 (843) 000-00-00\n",
+ "contacts": "+7 (843) 000-00-00",
+ "currency": "₽",
+ "webapp": {
+  "enabled": true,
+  "button": "📱 Открыть приложение",
+  "accent": "#2f80ed",
+  "tagline": "Пример мини-приложения",
+  "emoji": "✨"
+ },
+ "catalog": {
+  "button": "🛍 Услуги и цены",
+  "intro": "Выберите раздел:",
+  "min_order": 0,
+  "order_name": "Заказ",
+  "checkout_questions": [
+   {
+    "key": "name",
+    "label": "Имя",
+    "text": "Как к вам обращаться?",
+    "type": "text"
+   },
+   {
+    "key": "phone",
+    "label": "Телефон",
+    "text": "Номер телефона для связи:",
+    "type": "phone"
+   },
+   {
+    "key": "comment",
+    "label": "Комментарий",
+    "text": "Комментарий к заказу?",
+    "optional": true,
+    "type": "text"
+   }
+  ],
+  "categories": [
+   {
+    "name": "Подарочные сертификаты",
+    "description": "Электронный сертификат пришлём в Telegram.",
+    "items": [
+     {
+      "id": "cert3000",
+      "name": "Сертификат на 3 000 ₽",
+      "price": 3000
+     },
+     {
+      "id": "cert5000",
+      "name": "Сертификат на 5 000 ₽",
+      "price": 5000,
+      "description": "Самый популярный 🎁"
+     }
+    ]
+   }
+  ]
+ },
+ "booking": {
+  "button": "📅 Записаться",
+  "intro": "Выберите услугу:",
+  "services": [
+   {
+    "id": "s1",
+    "name": "Консультация",
+    "price": 1500,
+    "description": "30 минут"
+   },
+   {
+    "id": "s2",
+    "name": "Полный сеанс",
+    "price": 3500
+   }
+  ],
+  "days_ahead": 7,
+  "work_days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "slots": [
+   "10:00",
+   "12:00",
+   "14:00",
+   "16:00",
+   "18:00"
+  ],
+  "min_lead_minutes": 60,
+  "questions": [
+   {
+    "key": "name",
+    "label": "Имя",
+    "text": "Как к вам обращаться?",
+    "type": "text"
+   },
+   {
+    "key": "phone",
+    "label": "Телефон",
+    "text": "Номер телефона:",
+    "type": "phone"
+   }
+  ]
+ },
+ "forms": [
+  {
+   "id": "feedback",
+   "button": "💬 Отзыв",
+   "title": "Отзыв",
+   "intro": "Нам важно ваше мнение — 2 вопроса.",
+   "questions": [
+    {
+     "key": "score",
+     "label": "Оценка",
+     "text": "Оцените нас:",
+     "choices": [
+      "5 😍",
+      "4 🙂",
+      "3 😐",
+      "2 🙁",
+      "1 😡"
+     ],
+     "type": "choice"
+    },
+    {
+     "key": "text",
+     "label": "Отзыв",
+     "text": "Что понравилось или что улучшить?",
+     "optional": true,
+     "type": "text"
+    }
+   ]
+  }
+ ]
+}
