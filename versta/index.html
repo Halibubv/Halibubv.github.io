@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ВЕРСТА — салон и студия редких автомобилей (демо)</title>
+  <meta name="description" content="Демо-сайт вымышленного салона «Верста»: машины в наличии, детейлинг, покраска, замена оптики, датчики удара, авто под заказ и видеоотчёт о готовой машине.">
+  <meta property="og:title" content="ВЕРСТА — салон и студия редких автомобилей">
+  <meta property="og:description" content="Продаём редкие машины и доводим их до идеала. Демо-проект для портфолио.">
+  <meta property="og:image" content="preview.jpg">
+  <meta name="theme-color" content="#09090a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2309090a'/%3E%3Cg fill='%23ecebe6'%3E%3Crect x='13' y='4' width='6' height='5'/%3E%3Crect x='13' y='14' width='6' height='5'/%3E%3Crect x='13' y='24' width='6' height='4'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tektur:wdth,wght@75..100,400..800&family=Onest:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap top__in">
+    <a class="logo" href="#" aria-label="ВЕРСТА, на главную">
+      <span class="logo__post" aria-hidden="true"></span>
+      <span class="logo__word">ВЕРСТА</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Разделы">
+      <a href="#stock">Наличие</a>
+      <a href="#studio">Студия</a>
+      <a href="#paint">Конфигуратор</a>
+      <a href="#works">Работы</a>
+      <a href="#ready">Видеоотчёт</a>
+      <a href="#book">Запись</a>
+    </nav>
+    <a class="top__phone" href="tel:+70000000000">+7 (000) 000-00-00</a>
+    <a class="btn btn--light btn--sm" href="#book">Записаться</a>
+    <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+<!-- ======================= ПЕРВЫЙ ЭКРАН ======================= -->
+<section class="hero" aria-label="Машина в шоуруме">
+  <div class="hero__grid" aria-hidden="true"></div>
+
+  <div class="wrap hero__body">
+    <div class="hero__intro">
+      <p class="hero__tag mono">Салон и студия · Москва · демо</p>
+      <h1>Продаём редкие машины. <br><em>Доводим их до идеала.</em></h1>
+      <p class="hero__lead">Подбираем Porsche, Bentley, Rolls-Royce и ещё пять марок. Красим, полируем, меняем оптику и ставим датчики удара в своей студии. Когда машина готова, присылаем видеоотчёт.</p>
+      <div class="hero__cta">
+        <a class="btn btn--light" href="#stock">Машины в наличии <span class="arr">→</span></a>
+        <a class="btn btn--ghost" href="#studio">Услуги студии</a>
+      </div>
+    </div>
+
+    <div class="stage" id="stage">
+      <div class="stage__code" id="stageCode" aria-hidden="true">911</div>
+      <div class="stage__floor" aria-hidden="true"></div>
+      <div class="stage__cars" id="stageCars"></div>
+    </div>
+
+    <aside class="specs" aria-live="polite">
+      <div class="specs__card">
+        <p class="specs__brand mono" id="specBrand">Porsche</p>
+        <h2 class="specs__name" id="specName">911 Turbo S</h2>
+        <div class="gauges" id="gauges"></div>
+        <div class="specs__price">
+          <strong id="specPrice">38,5 млн ₽</strong>
+          <a class="specs__link" id="specLink" href="#stock">В каталоге →</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="wrap">
+    <div class="picker" id="picker" role="tablist" aria-label="Машины на подиуме"></div>
+  </div>
+</section>
+
+<!-- ======================= МАРКИ ======================= -->
+<section class="sec sec--line" id="brands" aria-labelledby="brands-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="mono">[01] Марки</p>
+        <h2 id="brands-h">Восемь марок, которые мы знаем изнутри</h2>
+      </div>
+      <p>Выберите марку, и каталог ниже покажет только её машины. Цифра в углу — сколько машин этой марки сейчас стоит в шоуруме.</p>
+    </div>
+    <div class="brands reveal" id="brandGrid"></div>
+  </div>
+</section>
+
+<!-- ======================= КАТАЛОГ ======================= -->
+<section class="sec sec--line" id="stock" aria-labelledby="stock-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="mono">[02] В наличии</p>
+        <h2 id="stock-h">Машины в шоуруме</h2>
+      </div>
+      <p>Все машины проверены: толщиномер по каждой детали, компьютерная диагностика, история по VIN. Можно приехать посмотреть или записаться на тест-драйв.</p>
+    </div>
+
+    <div class="filters reveal">
+      <div class="chips" id="brandChips" role="group" aria-label="Марка"></div>
+      <div class="seg" id="bodySeg" role="group" aria-label="Кузов">
+        <button type="button" data-body="all" aria-pressed="true">Все</button>
+        <button type="button" data-body="coupe" aria-pressed="false">Купе</button>
+        <button type="button" data-body="suv" aria-pressed="false">Внедорожник</button>
+        <button type="button" data-body="sedan" aria-pressed="false">Седан</button>
+      </div>
+      <div class="sort">
+        <span class="found" id="found"></span>
+        <label class="visually-hidden" for="sortSel">Сортировка</label>
+        <select class="select" id="sortSel">
+          <option value="price-desc">Сначала дороже</option>
+          <option value="price-asc">Сначала дешевле</option>
+          <option value="power">Мощнее</option>
+          <option value="accel">Быстрее разгон</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="cars" id="cars"></div>
+    <p class="note">Демо: цены условные, характеристики по данным производителей, округлены.</p>
+  </div>
+</section>
+
+<!-- ======================= СТУДИЯ ======================= -->
+<section class="sec sec--line" id="studio" aria-labelledby="studio-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="mono">[03] Студия</p>
+        <h2 id="studio-h">Что делаем с машиной в своей студии</h2>
+      </div>
+      <p>Работаем с машинами из салона и с теми, что вы привезли сами. На каждую работу присылаем фото по ходу дела и видео в конце.</p>
+    </div>
+    <div class="svc-grid" id="services"></div>
+  </div>
+</section>
+
+<!-- ======================= КОНФИГУРАТОР ======================= -->
+<section class="sec paint" id="paint" aria-labelledby="paint-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="mono">[04] Конфигуратор покраски</p>
+        <h2 id="paint-h">Выберите цвет до того, как машина поедет в камеру</h2>
+      </div>
+      <p>Нажмите на образец краски, и машина перекрасится. Когда цвет выбран, мастер покажет выкрас на панели вживую: на экране и на металле цвет всегда немного разный.</p>
+    </div>
+
+    <div class="cfg reveal">
+      <div class="cfg__stage">
+        <div class="cfg__label mono"><span>Porsche 911 GT3 RS</span><span id="cfgCode">PNT-01</span></div>
+        <div class="cfg__imgs" id="cfgImgs"></div>
+      </div>
+      <div class="cfg__panel">
+        <p class="mono">Цвет кузова</p>
+        <p class="cfg__name" id="cfgName">Белый лёд</p>
+        <p class="cfg__desc" id="cfgDesc"></p>
+        <div class="swatches" id="swatches" role="radiogroup" aria-label="Цвет кузова"></div>
+        <div class="cfg__finish" role="group" aria-label="Тип покрытия">
+          <p class="mono">Покрытие</p>
+          <div class="seg seg--light" id="finishSeg">
+            <button type="button" data-finish="gloss" aria-pressed="true">Глянец</button>
+            <button type="button" data-finish="satin" aria-pressed="false">Сатин</button>
+          </div>
+        </div>
+        <dl class="cfg__sum">
+          <div><dt>Полная покраска</dt><dd id="cfgPrice">от 1,2 млн ₽</dd></div>
+          <div><dt>Срок</dt><dd id="cfgTerm">18–21 день</dd></div>
+        </dl>
+        <a class="btn btn--dark" href="#book" id="cfgBook">Записаться на покраску <span class="arr">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= РАБОТЫ / ПЛАКАТЫ ======================= -->
+<section class="sec sec--line" id="works" aria-labelledby="works-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="mono">[05] Готовые машины</p>
+        <h2 id="works-h">Работы студии. Каждая машина — плакат</h2>
+      </div>
+      <div class="works-head">
+        <p>Откройте плакат, чтобы пролистать фото и узнать, что мы сделали с машиной. Или переключитесь на белый фон, если хотите рассмотреть кузов без цвета вокруг.</p>
+        <div class="seg" id="posterMode" role="group" aria-label="Вид работ">
+          <button type="button" data-mode="poster" aria-pressed="true">Плакат</button>
+          <button type="button" data-mode="white" aria-pressed="false">Белый фон</button>
+        </div>
+      </div>
+    </div>
+    <div class="posters" id="posters"></div>
+  </div>
+</section>
+
+<!-- ======================= АВТО ГОТОВО ======================= -->
+<section class="sec sec--line ready" id="ready" aria-labelledby="ready-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="mono">[06] Видеоотчёт</p>
+        <h2 id="ready-h">Машина готова — вам приходит видео</h2>
+      </div>
+      <p>Пока машина у нас, вы видите в приложении, на каком она этапе. В день готовности приходит уведомление и короткий ролик из студии: кузов, диски, детали. С вашего согласия ролик потом попадает в наши работы.</p>
+    </div>
+
+    <div class="rdy reveal">
+      <div class="phone" aria-label="Пример уведомления на телефоне">
+        <div class="phone__screen">
+          <div class="phone__time mono" id="phoneTime">18:42</div>
+          <div class="push" id="push">
+            <div class="push__app"><span class="logo__post logo__post--sm" aria-hidden="true"></span><b>ВЕРСТА</b><span>сейчас</span></div>
+            <p class="push__title">Ваш Porsche 911 GT3 RS готов</p>
+            <p class="push__text">Покраска и плёнка закончены. Смотрите видео из студии, машину можно забрать с завтрашнего дня.</p>
+          </div>
+          <ol class="track" aria-label="Этапы работ">
+            <li class="is-done"><i></i><span>Приняли машину</span><small>12 окт</small></li>
+            <li class="is-done"><i></i><span>Разборка и подготовка</span><small>14 окт</small></li>
+            <li class="is-done"><i></i><span>Покраска</span><small>21 окт</small></li>
+            <li class="is-done"><i></i><span>Плёнка и сборка</span><small>29 окт</small></li>
+            <li class="is-now"><i></i><span>Готова к выдаче</span><small>сегодня</small></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="player" id="player">
+        <div class="player__view" id="playerView"></div>
+        <div class="player__top">
+          <span class="rec mono"><i></i>Видеоотчёт<span class="hide-sm"> · заказ 0412</span></span>
+          <span class="mono" id="playerTime">0:00 / 0:24</span>
+        </div>
+        <div class="player__cap" id="playerCap">Кузов: покраска «розовый кварц»</div>
+        <div class="player__bar">
+          <button class="round round--light" type="button" id="playBtn" aria-label="Пауза">
+            <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" id="playIcon"><rect x="2" y="1" width="3.5" height="12" fill="currentColor"/><rect x="8.5" y="1" width="3.5" height="12" fill="currentColor"/></svg>
+          </button>
+          <div class="chapters" id="chapters"></div>
+        </div>
+      </div>
+    </div>
+    <p class="note">Демо: ролик собран из фото, уведомление и номер заказа условные.</p>
+  </div>
+</section>
+
+<!-- ======================= КАК РАБОТАЕМ ======================= -->
+<section class="sec sec--line" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="mono">[07] Как работаем</p>
+        <h2 id="how-h">Четыре версты от заявки до ключей</h2>
+      </div>
+      <p>Неважно, покупаете вы машину или отдаёте свою в студию: путь один и тот же, и на каждом шаге вы знаете, что происходит.</p>
+    </div>
+    <div class="road reveal">
+      <div class="post">
+        <div class="post__pillar" data-km="верста 1" aria-hidden="true"></div>
+        <h3>Заявка и созвон</h3>
+        <p>Уточняем, что нужно: конкретная машина, подбор под бюджет или работы в студии.</p>
+      </div>
+      <div class="post">
+        <div class="post__pillar" data-km="верста 2" aria-hidden="true"></div>
+        <h3>Осмотр</h3>
+        <p>Смотрим машину вживую и называем точную цену и срок до начала работ.</p>
+        <ul><li>толщиномер по каждой детали</li><li>диагностика и история по VIN</li></ul>
+      </div>
+      <div class="post">
+        <div class="post__pillar" data-km="верста 3" aria-hidden="true"></div>
+        <h3>Работы с фотоотчётом</h3>
+        <p>Каждый этап отмечаем в приложении и присылаем фото. Без звонков «ну что там».</p>
+      </div>
+      <div class="post">
+        <div class="post__pillar" data-km="верста 4" aria-hidden="true"></div>
+        <h3>Видео и выдача</h3>
+        <p>Присылаем видеоотчёт, отдаём машину в шоуруме или привозим в закрытом автовозе.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ШОУРУМ + ЗАПИСЬ ======================= -->
+<section class="sec sec--line" id="book" aria-labelledby="book-h">
+  <div class="wrap">
+    <div class="room reveal">
+      <div class="room__pic">
+        <img src="img/showroom.jpg" alt="Шоурум и студия: машины под чехлами, купе в центре зала, бокс детейлинга на заднем плане" loading="lazy" width="1600" height="1067">
+        <div class="room__cap"><span>Шоурум и студия под одной крышей</span><span>Ленинградский пр-т, 00 (демо)</span></div>
+      </div>
+      <div class="drive">
+        <p class="mono">[08] Запись</p>
+        <h2 id="book-h">Приезжайте в шоурум или в студию</h2>
+
+        <form class="form" id="form" novalidate>
+          <div class="form__body" id="formBody">
+            <div class="seg seg--full" id="goalSeg" role="group" aria-label="Цель визита">
+              <button type="button" data-goal="drive" aria-pressed="true">Тест-драйв</button>
+              <button type="button" data-goal="studio" aria-pressed="false">Работы в студии</button>
+            </div>
+
+            <label class="input input--select">
+              <span id="whatLabel">Машина</span>
+              <select class="select select--wide" id="whatSel"></select>
+            </label>
+
+            <fieldset>
+              <legend>День</legend>
+              <div class="days" id="days"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Время</legend>
+              <div class="slots" id="slots"></div>
+            </fieldset>
+
+            <div class="inputs">
+              <label class="input"><span>Имя</span><input id="fName" name="name" autocomplete="given-name" placeholder="Как к вам обращаться"></label>
+              <label class="input"><span>Телефон</span><input id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__"></label>
+            </div>
+            <label class="agree"><input type="checkbox" id="fAgree"> Согласен на обработку данных. Это демо: заявка никуда не отправляется.</label>
+            <div class="form__bottom">
+              <button class="btn btn--accent" type="submit">Отправить заявку <span class="arr">→</span></button>
+              <p class="form__sum" id="formSum"></p>
+            </div>
+            <p class="form__err" id="formErr" role="alert"></p>
+          </div>
+
+          <div class="done" id="done" tabindex="-1">
+            <div class="done__mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M5 13.5l5 5L21 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Заявка принята</h3>
+            <p id="doneText"></p>
+            <button class="btn btn--ghost" type="button" id="again">Новая заявка</button>
+          </div>
+        </form>
+
+        <dl class="contacts">
+          <div><dt>Адрес</dt><dd>Москва, Ленинградский проспект, 00</dd></div>
+          <div><dt>Шоурум</dt><dd>ежедневно 10:00–21:00</dd></div>
+          <div><dt>Студия</dt><dd>пн–сб 09:00–20:00</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ВОПРОСЫ ======================= -->
+<section class="sec sec--line" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="mono">[09] Вопросы</p>
+        <h2 id="faq-h">Коротко о главном</h2>
+      </div>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>Можно привезти свою машину, а не покупать у вас?<i aria-hidden="true"></i></summary>
+        <p>Да. Студия работает с любыми машинами: покраска, полировка, плёнка, оптика, шины и датчики. Перед работой осматриваем машину и называем точную цену.</p>
+      </details>
+      <details>
+        <summary>Что за датчики удара?<i aria-hidden="true"></i></summary>
+        <p>Небольшой модуль прячется под обшивкой и записывает удары и толчки, пока машина стоит или едет. Если кто-то задел её на парковке, вы получите уведомление с временем и силой удара.</p>
+      </details>
+      <details>
+        <summary>Как работает «авто под заказ»?<i aria-hidden="true"></i></summary>
+        <p>Вы называете модель, комплектацию и цвет. Мы находим машину, проверяем её на месте, привозим, оформляем и при желании сразу перекрашиваем или оклеиваем в студии.</p>
+      </details>
+      <details>
+        <summary>Видео с моей машиной попадёт на сайт?<i aria-hidden="true"></i></summary>
+        <p>Только если вы согласитесь. Номера и личные детали в кадр не попадают.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot__word" aria-hidden="true">ВЕРСТА</p>
+    <div class="foot__row">
+      <span>© ВЕРСТА, салон и студия</span>
+      <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+      <span>Москва, Ленинградский проспект, 00</span>
+      <a href="https://halibubv.github.io/">Сайт сделал Halibubv</a>
+    </div>
+    <p class="demo-note">Демо-проект для портфолио. «Верста» — вымышленный салон: цены, адрес, телефон и номер заказа условные. Названия моделей и марок принадлежат их владельцам и используются только как примеры машин в каталоге. Фото сгенерированы.</p>
+  </div>
+</footer>
+
+<!-- Галерея работы -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+  <div class="lb__inner">
+    <div class="lb__media">
+      <img id="lbImg" alt="">
+      <button class="round round--glass lb__prev" type="button" id="lbPrev" aria-label="Предыдущее фото">←</button>
+      <button class="round round--glass lb__next" type="button" id="lbNext" aria-label="Следующее фото">→</button>
+      <span class="lb__count mono" id="lbCount"></span>
+    </div>
+    <div class="lb__side">
+      <button class="round lb__close" type="button" id="lbClose" aria-label="Закрыть">✕</button>
+      <p class="mono" id="lbBrand"></p>
+      <h3 id="lbTitle"></h3>
+      <p class="lb__text" id="lbText"></p>
+      <ul class="lb__list" id="lbList"></ul>
+      <div class="lb__thumbs" id="lbThumbs"></div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
