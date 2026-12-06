@@ -26,4 +26,12 @@ window.WORKS = [
     image: "penka/screenshot.jpg",
     link: "penka/",
   },
+  {
+    title: "Тушь",
+    kind: "Демо-сайт тату-студии",
+    text: "Вымышленная тату- и пирсинг-студия в готической эстетике: каталог тату с фильтром, каталог проколов с ценами по уровню мастера, галерея работ и форма записи.",
+    stack: ["HTML", "CSS", "JavaScript"],
+    image: "tush/preview.jpg",
+    link: "tush/",
+  },
 ];
