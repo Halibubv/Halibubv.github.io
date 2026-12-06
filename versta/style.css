@@ -71,12 +71,11 @@ button { cursor: pointer; }
 .top.is-solid { background: rgba(9, 9, 10, .86); backdrop-filter: blur(14px); border-color: var(--line); }
 .top__in { display: flex; align-items: center; gap: 28px; height: 72px; }
 .logo { display: inline-flex; align-items: center; gap: 12px; }
-.logo__post {
-  width: 10px; height: 30px; border-radius: 2px;
-  background: repeating-linear-gradient(180deg, var(--text) 0 6px, #0b0b0c 6px 12px);
-  box-shadow: 0 0 0 1px var(--text);
-}
-.logo__word { font: 600 22px/1 var(--f-display); font-stretch: 130%; letter-spacing: .14em; }
+.logo__mark { width: 17px; height: 34px; flex: none; color: var(--text); transition: transform .4s cubic-bezier(.2, .7, .2, 1); }
+.logo:hover .logo__mark { transform: translateX(2px) skewX(-4deg); }
+.logo__text { display: grid; gap: 5px; }
+.logo__sub { font: 500 9px/1 var(--f-mono); letter-spacing: .38em; text-transform: uppercase; color: var(--muted); padding-left: 2px; }
+.logo__word { font: 600 21px/1 var(--f-display); font-stretch: 100%; letter-spacing: .2em; }
 .nav { display: flex; gap: 26px; margin-left: auto; }
 .nav a { font-size: 14px; color: var(--muted); transition: color .2s; }
 .nav a:hover { color: var(--text); }
@@ -439,7 +438,8 @@ button { cursor: pointer; }
 .push__app { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); margin-bottom: 8px; }
 .push__app b { color: var(--text); font-weight: 600; letter-spacing: .08em; font-size: 11px; }
 .push__app span:last-child { margin-left: auto; }
-.logo__post--sm { width: 6px; height: 16px; }
+.push__mark { width: 8px; height: 16px; color: var(--text); --mark-gap: #3a3a3e; }
+.logo--foot { color: var(--text); }
 .push__title { margin: 0 0 4px; font-weight: 600; font-size: 15px; }
 .push__text { margin: 0; font-size: 13px; color: #c4c3be; line-height: 1.45; }
 .track { list-style: none; margin: auto 0 0; padding: 0 4px; display: grid; gap: 0; }

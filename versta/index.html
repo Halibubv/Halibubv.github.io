@@ -9,19 +9,31 @@
   <meta property="og:description" content="Продаём редкие машины и доводим их до идеала. Демо-проект для портфолио.">
   <meta property="og:image" content="preview.jpg">
   <meta name="theme-color" content="#09090a">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2309090a'/%3E%3Cg fill='%23ecebe6'%3E%3Crect x='13' y='4' width='6' height='5'/%3E%3Crect x='13' y='14' width='6' height='5'/%3E%3Crect x='13' y='24' width='6' height='4'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090a'/%3E%3CclipPath id='c'%3E%3Cpath d='M28 6h17L37 58H20z'/%3E%3C/clipPath%3E%3Cg clip-path='url(%23c)'%3E%3Crect width='64' height='64' fill='%23ecebe6'/%3E%3Cpath d='M0 26 64 10v7L0 33zM0 40l64-16v7L0 47zM0 54l64-16v7L0 61z' fill='%2309090a'/%3E%3C/g%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Tektur:wdth,wght@75..100,400..800&family=Onest:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <clipPath id="markClip"><path d="M11 1.5h19.5L21 62.5H1.5z"/></clipPath>
+    <symbol id="mark" viewBox="0 0 32 64">
+      <g clip-path="url(#markClip)">
+        <rect width="32" height="64" fill="currentColor"/>
+        <path d="M0 18 32 10v8L0 26zM0 34l32-8v8L0 42zM0 50l32-8v8L0 58z" fill="var(--mark-gap, #09090a)"/>
+      </g>
+      <path d="M11 1.5h19.5L21 62.5H1.5z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+</svg>
 
 <header class="top" id="top">
   <div class="wrap top__in">
     <a class="logo" href="#" aria-label="ВЕРСТА, на главную">
-      <span class="logo__post" aria-hidden="true"></span>
-      <span class="logo__word">ВЕРСТА</span>
+      <svg class="logo__mark" viewBox="0 0 32 64" aria-hidden="true"><use href="#mark"/></svg>
+      <span class="logo__text"><span class="logo__word">ВЕРСТА</span><span class="logo__sub">салон · студия</span></span>
     </a>
     <nav class="nav" id="nav" aria-label="Разделы">
       <a href="#stock">Наличие</a>
@@ -216,7 +228,7 @@
         <div class="phone__screen">
           <div class="phone__time mono" id="phoneTime">18:42</div>
           <div class="push" id="push">
-            <div class="push__app"><span class="logo__post logo__post--sm" aria-hidden="true"></span><b>ВЕРСТА</b><span>сейчас</span></div>
+            <div class="push__app"><svg class="push__mark" viewBox="0 0 32 64" aria-hidden="true"><use href="#mark"/></svg><b>ВЕРСТА</b><span>сейчас</span></div>
             <p class="push__title">Ваш Porsche 911 GT3 RS готов</p>
             <p class="push__text">Покраска и плёнка закончены. Смотрите видео из студии, машину можно забрать с завтрашнего дня.</p>
           </div>
@@ -384,7 +396,7 @@
   <div class="wrap">
     <p class="foot__word" aria-hidden="true">ВЕРСТА</p>
     <div class="foot__row">
-      <span>© ВЕРСТА, салон и студия</span>
+      <span class="logo logo--foot"><svg class="logo__mark" viewBox="0 0 32 64" aria-hidden="true"><use href="#mark"/></svg><span class="logo__text"><span class="logo__word">ВЕРСТА</span><span class="logo__sub">салон · студия</span></span></span>
       <a href="tel:+70000000000">+7 (000) 000-00-00</a>
       <span>Москва, Ленинградский проспект, 00</span>
       <a href="https://halibubv.github.io/">Сайт сделал Halibubv</a>
