@@ -6,7 +6,7 @@
  "webapp": {
   "enabled": true,
   "button": "📱 Открыть приложение",
-  "accent": "#d62828",
+  "accent": "#b42318",
   "tagline": "Тхэквондо для детей и взрослых",
   "emoji": "🥋"
  },
