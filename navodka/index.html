@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Наводка — скачать программу для поиска клиентов без сайта</title>
+<meta name="description" content="Программа для Windows: находит бизнесы без сайта, проверяет их контакты и готовит сообщение для каждого. Бесплатно первые 50 бизнесов.">
+<meta name="theme-color" content="#07080d">
+<meta property="og:title" content="Наводка — поиск клиентов без сайта">
+<meta property="og:description" content="Программа для Windows. Находит бизнесы без сайта и готовит сообщение для каждого. Скачать бесплатно.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b7bff'/%3E%3Cstop offset='.55' stop-color='%235aa8ff'/%3E%3Cstop offset='1' stop-color='%2336d3e8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='10' fill='url(%23g)'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='16' cy='16' r='9' opacity='.6'/%3E%3Ccircle cx='16' cy='16' r='4.5'/%3E%3Cpath d='M16 16l6.5-6.5'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-radar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5" opacity=".55"/><circle cx="12" cy="12" r="4.5" opacity=".8"/><path d="M12 12 18 6"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-tg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M21 4.5 3.4 11.3c-.8.3-.8 1.4 0 1.7l4.4 1.5 1.7 5.2c.2.6 1 .8 1.5.3l2.5-2.4 4.6 3.4c.6.4 1.4.1 1.5-.6L22.2 5.7c.2-.8-.5-1.5-1.2-1.2Z"/><path d="m7.8 14.5 9.6-6.3-6.8 7.2"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2Z"/><path fill="currentColor" stroke="none" d="M9.2 8.3c.3-.4.8-.4 1 0l.8 1.7c.1.3 0 .6-.2.8l-.5.5a6 6 0 0 0 2.7 2.7l.5-.5c.2-.2.5-.3.8-.2l1.7.8c.4.2.4.7 0 1-.6.6-1.4.9-2.2.7a8.3 8.3 0 0 1-5.4-5.4c-.2-.8.1-1.6.8-2.1Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M6.6 3.5h2.6l1.4 4-2 1.5a12 12 0 0 0 6.4 6.4l1.5-2 4 1.4v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4.5 7 7.5 6 7.5-6"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 3.3 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.7l-5.2 2.8 1-5.9L3.5 9.5l5.9-.8L12 3.3Z"/></symbol>
+  <symbol id="i-dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M4.5 19.5h15"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v6.5c0 1.6 3.4 2.8 7.5 2.8s7.5-1.2 7.5-2.8V5.5M4.5 12v6.5c0 1.6 3.4 2.8 7.5 2.8s7.5-1.2 7.5-2.8V12"/></symbol>
+  <symbol id="i-win" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5.2 10.4 4v7.3H3zM11.4 3.9 21 2.5v8.8h-9.6zM3 12.3h7.4v7.4L3 18.6zM11.4 12.3H21v9.2l-9.6-1.4z"/></symbol>
+</svg>
+
+<div class="bgfx" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#">
+      <span class="mark"><svg><use href="#i-radar"/></svg></span>
+      <span><b>Наводка</b><small>поиск клиентов без сайта</small></span>
+    </a>
+    <nav aria-label="Разделы">
+      <a href="#how">Как работает</a>
+      <a href="#price">Тарифы</a>
+    </nav>
+    <a class="go go-sm" href="https://github.com/Halibubv/navodka/releases/latest/download/Navodka.exe"><svg><use href="#i-dl"/></svg>Скачать</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <span class="badge"><i></i>Программа для Windows 10 и 11</span>
+        <h1>Находит бизнесы без сайта<br>и готовит сообщение для каждого</h1>
+        <p class="lead">Для тех, кто делает сайты и Telegram-ботов. Выбираете город и сферы, «Наводка» собирает кафе, салоны и мастерские, проверяет их сайты и мессенджеры и подсказывает, кому писать первым.</p>
+        <div class="dl">
+          <a class="go go-lg" href="https://github.com/Halibubv/navodka/releases/latest/download/Navodka.exe">
+            <svg><use href="#i-win"/></svg>
+            <span>Скачать для Windows<small>Navodka.exe · около 18 МБ · бесплатно</small></span>
+          </a>
+          <p class="dl-note">Первые 50 бизнесов бесплатно, без оплаты и регистрации.<br>Если Windows предупредит о новой программе: «Подробнее» → «Выполнить в любом случае».</p>
+        </div>
+      </div>
+
+      <!-- Окно программы, собранное по её же стилям. Бизнесы вымышленные. -->
+      <div class="win glass" aria-label="Как выглядит программа">
+        <aside class="w-side">
+          <div class="logo logo-sm">
+            <span class="mark"><svg><use href="#i-radar"/></svg></span>
+            <span><b>Наводка</b><small>поиск клиентов без сайта</small></span>
+          </div>
+          <span class="w-nav on"><svg><use href="#i-radar"/></svg>Поиск</span>
+          <span class="w-nav"><svg><use href="#i-db"/></svg>База<em>14</em></span>
+          <span class="w-nav"><svg><use href="#i-star"/></svg>Подписка</span>
+          <span class="w-sp"></span>
+          <span class="w-plan">Тариф <b>Бесплатный</b><br>Найдено 14 из 50<span class="pbar"><i style="width:28%"></i></span></span>
+        </aside>
+        <div class="w-main">
+          <div class="w-head">
+            <div><h2>Найти бизнесы</h2><p>Город, категории и поехали.</p></div>
+          </div>
+          <div class="w-search glass">
+            <span class="w-inp"><svg><use href="#i-search"/></svg>Ваш город</span>
+            <span class="w-chips"><span class="chip on">Кафе и кофейни</span><span class="chip on">Барбершопы</span><span class="chip">Автосервисы</span><span class="chip on">Салоны красоты</span></span>
+            <button class="go go-xs" type="button" id="findBtn"><svg><use href="#i-search"/></svg>Найти бизнесы</button>
+          </div>
+          <div class="w-stats" id="wStats">
+            <span class="stat glass" style="--c:#8b7bff"><b data-n="14">0</b><small><i></i>Всего</small></span>
+            <span class="stat glass" style="--c:var(--none)"><b data-n="6">0</b><small><i></i>Без сайта</small></span>
+            <span class="stat glass" style="--c:var(--social)"><b data-n="4">0</b><small><i></i>Только соцсети</small></span>
+            <span class="stat glass" style="--c:var(--dead)"><b data-n="2">0</b><small><i></i>Сайт не работает</small></span>
+          </div>
+          <div class="w-grid" id="wGrid"></div>
+        </div>
+      </div>
+      <p class="demo-note">Так выглядит программа. Бизнесы в примере вымышленные. Кнопка «Написать» тут работает, попробуйте.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="how">
+    <div class="wrap">
+      <h2 class="h2">Как это работает</h2>
+      <div class="steps">
+        <div class="step glass"><span class="num">1</span><h3>Город и сферы</h3><p>Вводите город и отмечаете, кого искать: кафе, барбершопы, автосервисы, салоны, клиники и другие. Бизнесы берутся из OpenStreetMap.</p></div>
+        <div class="step glass"><span class="num">2</span><h3>Проверка</h3><p>Программа открывает сайты бизнесов и смотрит, работают ли они. Страницы во ВКонтакте, на 2ГИС и Taplink сайтом не считаются. Telegram-ник проверяется: человек это, канал или бот.</p></div>
+        <div class="step glass"><span class="num">3</span><h3>Кому писать первым</h3><p>У каждого бизнеса есть оценка потенциала. Сверху те, кому сайт нужен больше всего, внизу те, у кого уже всё есть.</p></div>
+        <div class="step glass"><span class="num">4</span><h3>«Написать»</h3><p>Кнопка открывает Telegram, WhatsApp или почту с готовым текстом под этот бизнес. Вы читаете, отправляете сами, и бизнес отмечается как «Написал».</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="price">
+    <div class="wrap">
+      <h2 class="h2">Тарифы</h2>
+      <p class="sec-lead">Все возможности есть в любом тарифе. Отличается только, сколько бизнесов можно найти, и выгрузка в Excel.</p>
+      <div class="tiers">
+        <div class="tier glass">
+          <b>Бесплатный</b>
+          <span class="pr">0 ₽</span>
+          <ul><li>50 бизнесов всего</li><li>Проверка сайтов и мессенджеров</li><li>Кнопка «Написать»</li><li class="no">Без выгрузки в Excel</li></ul>
+          <a class="btn" href="https://github.com/Halibubv/navodka/releases/latest/download/Navodka.exe"><svg><use href="#i-dl"/></svg>Скачать</a>
+        </div>
+        <div class="tier glass">
+          <b>Старт</b>
+          <span class="pr">150 ₽ <small>/ 30 дней</small></span>
+          <ul><li>500 бизнесов в месяц</li><li>Выгрузка в Excel</li><li>Ключ на 2 компьютера</li></ul>
+          <a class="btn pri" href="#buy">Купить</a>
+        </div>
+        <div class="tier glass on">
+          <b>Про</b>
+          <span class="pr">390 ₽ <small>/ 30 дней</small></span>
+          <ul><li>3000 бизнесов в месяц</li><li>Выгрузка в Excel</li><li>Ключ на 2 компьютера</li></ul>
+          <a class="btn pri" href="#buy">Купить</a>
+        </div>
+        <div class="tier glass">
+          <b>Безлимит</b>
+          <span class="pr">990 ₽ <small>/ 30 дней</small></span>
+          <ul><li>Без ограничений</li><li>Выгрузка в Excel</li><li>Ключ на 2 компьютера</li></ul>
+          <a class="btn pri" href="#buy">Купить</a>
+        </div>
+      </div>
+      <div class="upd" id="buy">
+        <b>Как оплатить</b>
+        Скачайте программу, откройте раздел «Подписка» и нажмите «Купить» у нужного тарифа. Оплата через ЮKassa, ключ активируется сам. Продление прибавляет 30 дней к текущему сроку.
+      </div>
+    </div>
+  </section>
+
+  <section class="sec end">
+    <div class="wrap">
+      <div class="end-card glass">
+        <span class="mark mark-lg"><svg><use href="#i-radar"/></svg></span>
+        <h2>Попробуйте на своём городе</h2>
+        <p>50 бизнесов бесплатно, этого хватит, чтобы проверить программу в деле.</p>
+        <a class="go go-lg" href="https://github.com/Halibubv/navodka/releases/latest/download/Navodka.exe">
+          <svg><use href="#i-win"/></svg>
+          <span>Скачать для Windows<small>Navodka.exe · около 18 МБ</small></span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <!-- ЗАПОЛНИТЬ: данные продавца нужны ЮKassa. -->
+      <p><span class="todo">[ФИО полностью]</span>, самозанятый · ИНН <span class="todo">[12 цифр]</span></p>
+      <p>Почта: <span class="todo">[адрес почты]</span> · Telegram: <a href="https://t.me/TotidJ76" target="_blank" rel="noopener">@TotidJ76</a></p>
+    </div>
+    <div class="foot-links">
+      <a href="offer.html">Оферта</a>
+      <a href="offer.html#privacy">Персональные данные</a>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
