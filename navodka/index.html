@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Наводка — находит бизнесы без сайта и помогает им написать</title>
+<meta name="description" content="Программа для Windows для тех, кто делает сайты и Telegram-ботов. Находит бизнесы без сайта, проверяет их контакты и готовит личное сообщение для каждого. Бесплатно первые 50 бизнесов.">
+<meta name="theme-color" content="#f3efe6">
+<meta property="og:title" content="Наводка — находит бизнесы без сайта">
+<meta property="og:description" content="Список бизнесов без сайта, проверенные контакты и личное сообщение для каждого. Программа для Windows.">
+<meta property="og:image" content="og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2316181d'/%3E%3Cpath d='M16 6a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7z' fill='%23e8452c'/%3E%3Ccircle cx='16' cy='13' r='2.6' fill='%2316181d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top" aria-label="Наводка, наверх">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+      Наводка
+    </a>
+    <nav aria-label="Разделы">
+      <ul>
+        <li><a href="#how">Как работает</a></li>
+        <li><a href="#checks">Проверки</a></li>
+        <li><a href="#message">Сообщения</a></li>
+        <li><a href="#price">Тарифы</a></li>
+        <li><a href="#faq">Вопросы</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-ink btn-sm" href="https://github.com/Halibubv/navodka/releases/latest/download/Navodka.exe">Скачать</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <span class="kicker"><span class="dot"></span>Программа для Windows</span>
+      <h1>Находит бизнесы без&nbsp;сайта и&nbsp;помогает им&nbsp;написать</h1>
+      <p class="lead">Для тех, кто делает сайты и Telegram-ботов. Вы выбираете город и сферу, «Наводка» собирает кафе, салоны и мастерские, у которых нет нормального сайта, проверяет их контакты и готовит личное сообщение для каждого. Отправляете вы сами, в один клик.</p>
+      <div class="btns">
+        <a class="btn btn-accent" href="https://github.com/Halibubv/navodka/releases/latest/download/Navodka.exe">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
+          Скачать бесплатно
+        </a>
+        <a class="btn btn-line" href="#price">Тарифы</a>
+      </div>
+      <p class="hero-note">Windows 10 и 11 · около 18 МБ · первые 50 бизнесов бесплатно, без оплаты и привязки карты</p>
+    </div>
+
+    <figure class="map-card" aria-label="Демонстрация поиска на карте">
+      <div class="map-bar">
+        <span class="map-field"><b>Город</b> Любой</span>
+        <span class="map-field"><b>Сферы</b> кафе, салоны, автосервисы</span>
+        <button class="map-again" type="button" id="mapAgain">Искать снова</button>
+      </div>
+      <div class="map" id="map">
+        <svg class="map-svg" id="mapSvg" viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+        <div class="scan" id="scan" aria-hidden="true"></div>
+        <div class="pin-card" id="pinCard" hidden></div>
+      </div>
+      <figcaption class="map-foot">
+        <span><i class="lg lg-none"></i>сайта нет</span>
+        <span><i class="lg lg-weak"></i>соцсети или конструктор</span>
+        <span><i class="lg lg-ok"></i>сайт есть</span>
+        <span class="map-count" id="mapCount" aria-live="polite">Нажмите на точку</span>
+      </figcaption>
+      <p class="demo-mark">Демонстрация на вымышленных бизнесах</p>
+    </figure>
+  </div>
+</section>
+
+<main id="main">
+
+<section class="sec" id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <h2>От пустого города до&nbsp;первого сообщения за&nbsp;пару минут</h2>
+    </div>
+    <ol class="steps">
+      <li class="step">
+        <span class="step-n">1</span>
+        <h3>Город и сфера</h3>
+        <p>Вводите город и выбираете, кого искать: кофейни, барбершопы, автосервисы, студии и так далее.</p>
+      </li>
+      <li class="step">
+        <span class="step-n">2</span>
+        <h3>Проверка</h3>
+        <p>Программа смотрит, есть ли у бизнеса сайт и работает ли он, и куда ему реально можно написать.</p>
+      </li>
+      <li class="step">
+        <span class="step-n">3</span>
+        <h3>Личное сообщение</h3>
+        <p>Для каждого бизнеса собирается свой текст: с названием, под сферу и под то, чего ему не хватает.</p>
+      </li>
+      <li class="step">
+        <span class="step-n">4</span>
+        <h3>«Написать»</h3>
+        <p>Кнопка открывает Telegram, WhatsApp или почту с готовым текстом. Вы читаете, жмёте «Отправить», статус «Написал» ставится сам.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec sec-dark" id="checks">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <h2>Отличает настоящий сайт от&nbsp;страницы в&nbsp;соцсетях</h2>
+      <p class="sec-lead">Если в карточке бизнеса указана ссылка, это ещё не значит, что у него есть сайт. Вот что «Наводка» проверяет, прежде чем предложить вам этот бизнес.</p>
+    </div>
+    <div class="checks" id="checksList">
+      <div class="check">
+        <code>vk.com/kofeinya_zerno</code>
+        <span class="arrow" aria-hidden="true">→</span>
+        <p><b class="v v-none">Не сайт</b>Это соцсеть. Предложим сделать сайт.</p>
+      </div>
+      <div class="check">
+        <code>zerno.2gis.biz</code>
+        <span class="arrow" aria-hidden="true">→</span>
+        <p><b class="v v-none">Не сайт</b>Бесплатная страница на справочнике. Тоже предложим сайт.</p>
+      </div>
+      <div class="check">
+        <code>barber-room.ru</code>
+        <span class="arrow" aria-hidden="true">→</span>
+        <p><b class="v v-none">Не открывается</b>Сайт заброшен. Хороший повод написать.</p>
+      </div>
+      <div class="check">
+        <code>studio-nail.tilda.ws</code>
+        <span class="arrow" aria-hidden="true">→</span>
+        <p><b class="v v-weak">Конструктор</b>Сайт есть, поэтому главным предложим Telegram-бота.</p>
+      </div>
+      <div class="check">
+        <code>t.me/zerno_news</code>
+        <span class="arrow" aria-hidden="true">→</span>
+        <p><b class="v v-weak">Канал</b>Каналу написать нельзя. Ищем личный контакт в описании.</p>
+      </div>
+      <div class="check">
+        <code>@zerno_order_bot</code>
+        <span class="arrow" aria-hidden="true">→</span>
+        <p><b class="v v-ok">Бот уже есть</b>Бота не предлагаем, только сайт, который с ним связан.</p>
+      </div>
+      <div class="check">
+        <code>@ivan_barber_kzn</code>
+        <span class="arrow" aria-hidden="true">→</span>
+        <p><b class="v v-gray">Не найден</b>Ник из карточки устарел. Кнопка поведёт в WhatsApp или на почту.</p>
+      </div>
+    </div>
+    <p class="checks-note">Бизнесы, у которых уже есть и хороший сайт, и бот, уходят в конец списка, чтобы не тратить на них время.</p>
+  </div>
+</section>
+
+<section class="sec" id="message">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <h2>Не одинаковая рассылка, а&nbsp;своё сообщение каждому</h2>
+      <p class="sec-lead">Одинаковые тексты Telegram быстро считает спамом. Поэтому приветствие, представление, предложение и концовка подбираются под бизнес и чередуются. Попробуйте сами.</p>
+    </div>
+
+    <div class="composer">
+      <form class="composer-form" id="composer" onsubmit="return false">
+        <fieldset>
+          <legend>Сфера бизнеса</legend>
+          <div class="chips" id="nicheChips"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Что у него сейчас</legend>
+          <div class="chips" id="stateChips"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Что делаете вы</legend>
+          <div class="chips" id="offerChips"></div>
+        </fieldset>
+        <label class="field">
+          <span>Ваше имя</span>
+          <input type="text" id="myName" value="Антон" maxlength="24" autocomplete="given-name">
+        </label>
+      </form>
+
+      <div class="phone">
+        <div class="chat-head">
+          <span class="ava" id="chatAva">З</span>
+          <div><b id="chatTitle">Кофейня «Зерно»</b><small>был(а) недавно</small></div>
+        </div>
+        <div class="chat-body">
+          <div class="bubble" id="bubble" aria-live="polite"></div>
+        </div>
+        <div class="chat-actions">
+          <button type="button" class="btn btn-line btn-sm" id="variantBtn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4"/></svg>
+            Другой вариант
+          </button>
+          <button type="button" class="btn btn-ink btn-sm" id="copyBtn">Скопировать</button>
+        </div>
+      </div>
+    </div>
+    <p class="composer-note">Программа не отправляет сообщения сама. Массовая автоматическая рассылка ведёт к блокировке аккаунта, поэтому каждое сообщение вы отправляете своей рукой, по одному.</p>
+  </div>
+</section>
+
+<section class="sec sec-paper" id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">04</span>
+      <h2>Что ещё внутри</h2>
+    </div>
+    <div class="feats">
+      <div class="feat">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+        <h3>Фильтр по каналу связи</h3>
+        <p>Оставьте только тех, кому можно написать в Telegram, или только тех, у кого есть WhatsApp или почта.</p>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM4 10h16M10 4v16"/></svg>
+        <h3>Выгрузка в Excel</h3>
+        <p>Весь список с контактами, статусами и текстами сообщений в одной таблице, на платных тарифах.</p>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
+        <h3>Статусы</h3>
+        <p>Видно, кому вы уже написали, а кто ещё ждёт.</p>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>
+        <h3>Обновляется сама</h3>
+        <p>Новая версия ставится по кнопке внизу окна. Ваш список бизнесов при этом не трогается.</p>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v11H3zM8 20h8M12 16v4"/></svg>
+        <h3>Два компьютера</h3>
+        <p>Один ключ работает на двух компьютерах, например на рабочем и на ноутбуке.</p>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4v5c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V7z"/></svg>
+        <h3>Данные у вас</h3>
+        <p>Список бизнесов хранится на вашем компьютере. Берутся только контакты, которые бизнесы сами опубликовали.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="price">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">05</span>
+      <h2>Тарифы</h2>
+      <p class="sec-lead">Подписка на месяц. Начните бесплатно, а когда 50 бизнесов закончатся, выберите тариф по объёму.</p>
+    </div>
+
+    <div class="picker">
+      <label for="volume">Сколько бизнесов хотите обрабатывать в месяц?</label>
+      <div class="picker-row">
+        <input type="range" id="volume" min="0" max="5000" step="50" value="400">
+        <output id="volumeOut" for="volume">400</output>
+      </div>
+      <p class="picker-hint" id="volumeHint"></p>
+    </div>
+
+    <div class="plans" id="plans">
+      <article class="plan" data-plan="free" data-limit="50">
+        <h3>Бесплатно</h3>
+        <p class="plan-price"><b>0 ₽</b></p>
+        <p class="plan-limit">50 бизнесов всего</p>
+        <ul>
+          <li>Поиск по городу и сферам</li>
+          <li>Карточки с контактами</li>
+          <li>Кнопка «Написать»</li>
+          <li class="no">Без выгрузки в Excel</li>
+        </ul>
+        <a class="btn btn-line" href="https://github.com/Halibubv/navodka/releases/latest/download/Navodka.exe">Скачать</a>
+      </article>
+      <article class="plan" data-plan="start" data-limit="500" data-price="150">
+        <h3>Старт</h3>
+        <p class="plan-price"><b>150 ₽</b><span>/ месяц</span></p>
+        <p class="plan-limit">до 500 бизнесов в месяц</p>
+        <ul>
+          <li>Всё из бесплатного</li>
+          <li>Выгрузка в Excel</li>
+          <li>Ключ на 2 компьютера</li>
+        </ul>
+        <a class="btn btn-ink" href="#buy">Купить</a>
+      </article>
+      <article class="plan plan-main" data-plan="pro" data-limit="3000" data-price="390">
+        <span class="plan-tag">Для работы каждый день</span>
+        <h3>Про</h3>
+        <p class="plan-price"><b>390 ₽</b><span>/ месяц</span></p>
+        <p class="plan-limit">до 3000 бизнесов в месяц</p>
+        <ul>
+          <li>Всё из «Старта»</li>
+          <li>Проверка сайтов</li>
+          <li>Проверка Telegram: канал, бот, не найден</li>
+          <li>Готовые личные сообщения</li>
+        </ul>
+        <a class="btn btn-accent" href="#buy">Купить</a>
+      </article>
+      <article class="plan" data-plan="unlim" data-limit="Infinity" data-price="990">
+        <h3>Безлимит</h3>
+        <p class="plan-price"><b>990 ₽</b><span>/ месяц</span></p>
+        <p class="plan-limit">без ограничений</p>
+        <ul>
+          <li>Всё из «Про»</li>
+          <li>Сколько угодно городов и бизнесов</li>
+        </ul>
+        <a class="btn btn-ink" href="#buy">Купить</a>
+      </article>
+    </div>
+
+    <div class="buy" id="buy">
+      <div>
+        <h3>Как оплатить</h3>
+        <p>Скачайте программу и нажмите в ней «Купить» у нужного тарифа. Откроется страница оплаты ЮKassa, после оплаты ключ активируется сам. Продление прибавляет месяц к текущему сроку, ничего не сгорает.</p>
+      </div>
+      <div class="buy-btns">
+        <a class="btn btn-accent" href="https://github.com/Halibubv/navodka/releases/latest/download/Navodka.exe">Скачать программу</a>
+        <a class="btn btn-line" href="https://t.me/TotidJ76" target="_blank" rel="noopener">Вопрос по оплате</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-paper" id="faq">
+  <div class="wrap faq-wrap">
+    <div class="sec-head">
+      <span class="sec-num">06</span>
+      <h2>Вопросы</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Windows пишет «Windows защитил ваш компьютер». Что делать?</summary>
+        <p>Так Windows реагирует на новые программы, у которых пока мало скачиваний. Нажмите «Подробнее», затем «Выполнить в любом случае». Скачивайте программу только по кнопкам с этого сайта.</p>
+      </details>
+      <details>
+        <summary>Программа отправляет сообщения сама?</summary>
+        <p>Нет, и это сделано специально. Кнопка «Написать» открывает чат с уже вставленным текстом, а «Отправить» нажимаете вы. Так аккаунт не попадёт под блокировку за рассылку, а вы видите каждое сообщение перед отправкой.</p>
+      </details>
+      <details>
+        <summary>Откуда берутся бизнесы и контакты?</summary>
+        <p>Из открытых картографических данных и из того, что бизнесы сами публикуют: сайт, телефон, Telegram, WhatsApp, почта. Личные данные владельцев программа не собирает.</p>
+      </details>
+      <details>
+        <summary>Работает на Mac или телефоне?</summary>
+        <p>Пока только Windows 10 и 11.</p>
+      </details>
+      <details>
+        <summary>Что будет, когда закончится лимит или подписка?</summary>
+        <p>Уже найденные бизнесы и ваши статусы останутся в программе. Новые бизнесы добавлять не получится, пока не продлите тариф или не перейдёте на больший.</p>
+      </details>
+      <details>
+        <summary>Можно пользоваться на двух компьютерах?</summary>
+        <p>Да, один ключ работает на двух компьютерах. Если нужно перенести ключ на другой компьютер, напишите в Telegram.</p>
+      </details>
+      <details>
+        <summary>Можно ли вернуть деньги?</summary>
+        <p>Условия возврата описаны в <a href="offer.html#refund">оферте</a>. Если что-то не работает, сначала напишите в Telegram, разберёмся.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <a class="logo" href="#top">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        Наводка
+      </a>
+      <p>Программа для поиска клиентов для веб-разработчиков.</p>
+      <a class="btn btn-accent btn-sm" href="https://github.com/Halibubv/navodka/releases/latest/download/Navodka.exe">Скачать для Windows</a>
+    </div>
+    <div class="foot-col">
+      <h4>Продавец</h4>
+      <!-- ЗАПОЛНИТЬ: эти данные нужны ЮKassa. Замените текст в квадратных скобках. -->
+      <p><span class="todo">[ФИО полностью]</span>, самозанятый</p>
+      <p>ИНН <span class="todo">[12 цифр]</span></p>
+      <p>Почта: <span class="todo">[адрес почты для покупателей]</span></p>
+      <p>Telegram: <a href="https://t.me/TotidJ76" target="_blank" rel="noopener">@TotidJ76</a></p>
+    </div>
+    <div class="foot-col">
+      <h4>Документы</h4>
+      <p><a href="offer.html">Публичная оферта</a></p>
+      <p><a href="offer.html#privacy">Политика обработки персональных данных</a></p>
+      <p class="muted">Оплата через ЮKassa. После оплаты вы получаете чек.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
